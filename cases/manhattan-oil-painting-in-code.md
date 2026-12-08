@@ -1,0 +1,25 @@
+# Manhattan Oil Painting in Code
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/manhattan-oil-painting-in-code
+
+Manhattan Oil Painting in Code: a code-generated animation built with Gemini 4 Argon, shown in a 15-second recording shared on X.
+
+| | |
+|---|---|
+| Model | [Gemini 4 Argon](../README.md) |
+| Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
+| Author | [@_philschmid](https://x.com/_philschmid) |
+| Original post | 20k views · 150 likes · 12 reposts · 12 replies (as of 2026-12-07) |
+
+## Output
+
+[![Manhattan Oil Painting in Code](https://files.evalcases.com/cases/manhattan-oil-painting-in-code/cover-c6579145a6d1.webp)](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
+
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
+
+**Note:** Via @_philschmid on X.
+
+---
+[Original post](https://x.com/_philschmid/status/2110064538569560107) by @_philschmid · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._
