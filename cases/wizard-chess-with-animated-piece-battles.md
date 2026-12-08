@@ -13,7 +13,7 @@ Wizard Chess with Animated Piece Battles: a game built with Gemini 4 Argon, show
 
 ## Output
 
-[![Wizard Chess with Animated Piece Battles](https://files.evalcases.com/cases/wizard-chess-with-animated-piece-battles/cover-87e98d97b56e.webp)](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
+[![Wizard Chess with Animated Piece Battles](../assets/wizard-chess-with-animated-piece-battles.jpg)](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
 

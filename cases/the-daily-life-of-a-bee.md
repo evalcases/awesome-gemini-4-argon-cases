@@ -13,7 +13,7 @@ The Daily Life of a Bee: a code-generated animation built with Gemini 4 Argon, s
 
 ## Output
 
-[![The Daily Life of a Bee](https://files.evalcases.com/cases/the-daily-life-of-a-bee/cover-7ed2127283e5.webp)](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
+[![The Daily Life of a Bee](../assets/the-daily-life-of-a-bee.jpg)](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
 
 ▶ [See the result on EvalCases](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
 
