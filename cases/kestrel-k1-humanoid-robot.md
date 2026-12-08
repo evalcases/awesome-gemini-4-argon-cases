@@ -1,6 +1,6 @@
 # Kestrel K1 Humanoid Robot
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/kestrel-k1-humanoid-robot
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/kestrel-k1-humanoid-robot
 
 Kestrel K1 Humanoid Robot: a 3D scene built with Gemini 4 Argon, shown in a 71-second recording shared on X.
 
@@ -16,11 +16,11 @@ Kestrel K1 Humanoid Robot: a 3D scene built with Gemini 4 Argon, shown in a 71-s
 
 [![Kestrel K1 Humanoid Robot](https://files.evalcases.com/cases/kestrel-k1-humanoid-robot/cover-bec06198c525.webp)](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
 
 **Note:** Via @thtbee_ on X. The creator reports about 30 hours of iterative direction using Gemini 4 Argon, Three.js and Blender.
 
 ---
-[Original post](https://x.com/thtbee_/status/2110390964028330106) by @thtbee_ · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
+[Original post](https://x.com/thtbee_/status/2110390964028330106) by @thtbee_ · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Gummy Bears in Antigravity
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gummy-bears-in-antigravity
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gummy-bears-in-antigravity
 
 Gummy Bears in Antigravity: an interactive experience built with Gemini 4 Argon, shown in a 15-second recording shared on X.
 
@@ -45,11 +45,11 @@ UI
 
 [![Gummy Bears in Antigravity](https://files.evalcases.com/cases/gummy-bears-in-antigravity/cover-e37580806a93.webp)](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
 
 **Note:** Via @shpotes on X. The creator explicitly says this uses the same prompt as the linked Semichenko gummy-bear test. Prompt credited to Semichenko.
 
 ---
-[Original post](https://x.com/shpotes/status/2110222482632286672) by @shpotes · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
+[Original post](https://x.com/shpotes/status/2110222482632286672) by @shpotes · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

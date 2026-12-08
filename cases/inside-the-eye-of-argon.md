@@ -1,6 +1,6 @@
 # Inside the Eye of Argon
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/inside-the-eye-of-argon
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/inside-the-eye-of-argon
 
 Inside the Eye of Argon: a code-generated animation built with Gemini 4 Argon, shown in a 32-second recording shared on X.
 
@@ -15,11 +15,11 @@ Inside the Eye of Argon: a code-generated animation built with Gemini 4 Argon, s
 
 [![Inside the Eye of Argon](https://files.evalcases.com/cases/inside-the-eye-of-argon/cover-0f6ba01f0fc6.webp)](https://www.evalcases.com/cases/inside-the-eye-of-argon)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/inside-the-eye-of-argon)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/inside-the-eye-of-argon)
 
 **Note:** Via @chetaslua on X.
 
 ---
-[Original post](https://x.com/chetaslua/status/2110226024395067496) by @chetaslua · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/inside-the-eye-of-argon)
+[Original post](https://x.com/chetaslua/status/2110226024395067496) by @chetaslua · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/inside-the-eye-of-argon)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

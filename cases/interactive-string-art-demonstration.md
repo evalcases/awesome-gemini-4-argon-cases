@@ -1,6 +1,6 @@
 # Interactive String Art Demonstration
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/interactive-string-art-demonstration
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/interactive-string-art-demonstration
 
 Interactive String Art Demonstration: an interactive experience built with Gemini 4 Argon, shown in a 20-second recording shared on X.
 
@@ -15,11 +15,11 @@ Interactive String Art Demonstration: an interactive experience built with Gemin
 
 [![Interactive String Art Demonstration](https://files.evalcases.com/cases/interactive-string-art-demonstration/cover-972d7108fb77.webp)](https://www.evalcases.com/cases/interactive-string-art-demonstration)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/interactive-string-art-demonstration)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-string-art-demonstration)
 
 **Note:** Via @vamsibatchuk on X.
 
 ---
-[Original post](https://x.com/vamsibatchuk/status/2110040758996672602) by @vamsibatchuk · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/interactive-string-art-demonstration)
+[Original post](https://x.com/vamsibatchuk/status/2110040758996672602) by @vamsibatchuk · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/interactive-string-art-demonstration)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

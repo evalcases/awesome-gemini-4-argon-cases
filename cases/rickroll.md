@@ -1,6 +1,6 @@
 # Rickroll
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/rickroll
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/rickroll
 
 Rickroll: a code-generated animation built with Gemini 4 Argon, shown in a 30-second recording shared on X.
 
@@ -15,11 +15,11 @@ Rickroll: a code-generated animation built with Gemini 4 Argon, shown in a 30-se
 
 [![Rickroll](https://files.evalcases.com/cases/rickroll/cover-911fb3efa1e6.webp)](https://www.evalcases.com/cases/rickroll)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/rickroll)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/rickroll)
 
 **Note:** Via @Stefan_3D_AI on X.
 
 ---
-[Original post](https://x.com/Stefan_3D_AI/status/2110087609712296071) by @Stefan_3D_AI · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/rickroll)
+[Original post](https://x.com/Stefan_3D_AI/status/2110087609712296071) by @Stefan_3D_AI · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/rickroll)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

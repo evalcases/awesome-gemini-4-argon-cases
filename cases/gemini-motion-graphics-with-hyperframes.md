@@ -1,6 +1,6 @@
 # Gemini Motion Graphics with HyperFrames
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes
 
 Gemini Motion Graphics with HyperFrames: a code-generated animation built with Gemini 4 Argon, shown in a 16-second recording shared on X.
 
@@ -15,11 +15,11 @@ Gemini Motion Graphics with HyperFrames: a code-generated animation built with G
 
 [![Gemini Motion Graphics with HyperFrames](https://files.evalcases.com/cases/gemini-motion-graphics-with-hyperframes/cover-4c020cdb4d8d.webp)](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
 
 **Note:** Via @athrix_codes on X. Creator-reported workflow: Gemini 4 Argon with HyperFrames.
 
 ---
-[Original post](https://x.com/athrix_codes/status/2110210457642668158) by @athrix_codes · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
+[Original post](https://x.com/athrix_codes/status/2110210457642668158) by @athrix_codes · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

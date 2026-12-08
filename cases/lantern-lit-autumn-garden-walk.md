@@ -1,6 +1,6 @@
 # Lantern-Lit Autumn Garden Walk
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk
 
 Lantern-Lit Autumn Garden Walk: a 3D scene built with Gemini 4 Argon, shown in a 10-second recording shared on X.
 
@@ -15,11 +15,11 @@ Lantern-Lit Autumn Garden Walk: a 3D scene built with Gemini 4 Argon, shown in a
 
 [![Lantern-Lit Autumn Garden Walk](https://files.evalcases.com/cases/lantern-lit-autumn-garden-walk/cover-2a9351ff35d2.webp)](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
 
 **Note:** Via @taiyo_ai_gakuse on X.
 
 ---
-[Original post](https://x.com/taiyo_ai_gakuse/status/2110509784508313818) by @taiyo_ai_gakuse · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
+[Original post](https://x.com/taiyo_ai_gakuse/status/2110509784508313818) by @taiyo_ai_gakuse · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

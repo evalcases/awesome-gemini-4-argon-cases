@@ -1,6 +1,6 @@
 # Wildfires and Tectonic Shockwaves
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves
 
 Wildfires and Tectonic Shockwaves: a 3D scene built with Gemini 4 Argon, shown in a 20-second recording shared on X.
 
@@ -15,11 +15,11 @@ Wildfires and Tectonic Shockwaves: a 3D scene built with Gemini 4 Argon, shown i
 
 [![Wildfires and Tectonic Shockwaves](https://files.evalcases.com/cases/wildfires-and-tectonic-shockwaves/cover-13271fc8b189.webp)](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
 
 **Note:** Via @maxescu on X.
 
 ---
-[Original post](https://x.com/maxescu/status/2110045114718375948) by @maxescu · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
+[Original post](https://x.com/maxescu/status/2110045114718375948) by @maxescu · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

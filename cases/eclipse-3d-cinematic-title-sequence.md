@@ -1,6 +1,6 @@
 # ECLIPSE — 3D Cinematic Title Sequence
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence
 
 ECLIPSE — 3D Cinematic Title Sequence: a code-generated animation built with Gemini 4 Argon, shown in a 19-second recording shared on X.
 
@@ -15,11 +15,11 @@ ECLIPSE — 3D Cinematic Title Sequence: a code-generated animation built with G
 
 [![ECLIPSE — 3D Cinematic Title Sequence](https://files.evalcases.com/cases/eclipse-3d-cinematic-title-sequence/cover-bfd921cd763f.webp)](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
 
 **Note:** Via @pankajkumar_dev on X.
 
 ---
-[Original post](https://x.com/pankajkumar_dev/status/2110048822944727184) by @pankajkumar_dev · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
+[Original post](https://x.com/pankajkumar_dev/status/2110048822944727184) by @pankajkumar_dev · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

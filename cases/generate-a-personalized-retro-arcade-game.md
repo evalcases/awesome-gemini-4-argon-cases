@@ -1,6 +1,6 @@
 # Generate a Personalized Retro Arcade Game
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game
 
 Generate a Personalized Retro Arcade Game: a game built with Gemini 4 Argon, shown in a 77-second recording shared on X.
 
@@ -15,11 +15,11 @@ Generate a Personalized Retro Arcade Game: a game built with Gemini 4 Argon, sho
 
 [![Generate a Personalized Retro Arcade Game](https://files.evalcases.com/cases/generate-a-personalized-retro-arcade-game/cover-bb9fdd0eb989.webp)](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
 
 **Note:** Via @GoogleAI on X.
 
 ---
-[Original post](https://x.com/GoogleAI/status/2110039866788507709) by @GoogleAI · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
+[Original post](https://x.com/GoogleAI/status/2110039866788507709) by @GoogleAI · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._
