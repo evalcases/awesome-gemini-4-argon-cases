@@ -1,6 +1,6 @@
 # Awesome Gemini 4 Argon cases
 
-The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Each file has the context, the prompt when the author shared it, the output, and a link to the work on evalcases.com, where you can watch or run it and compare it with other models.
+The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the work on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
 **Released:** 2026-10-13  
@@ -8,75 +8,75 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](
 
 ## Works (58)
 
-| Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|
-| [Fourier Epicycles — Cycling Pelican](cases/fourier-epicycles-cycling-pelican.md) | 2D graphics | @fofrAI | 8.4k | — |
-| [Pixel CAD Exploded View](cases/pixel-cad-exploded-view.md) | 3D objects | @sundarpichai | 6.9k | — |
-| [Wizard Chess with Animated Piece Battles](cases/wizard-chess-with-animated-piece-battles.md) | Games | @demishassabis | 5.2k | — |
-| [534 Code Paintings](cases/534-code-paintings.md) | 2D graphics | @kickingkeys | 2.5k | — |
-| [Desk Racer — A Home Office Racing Game](cases/desk-racer-a-home-office-racing-game.md) | Games | @genevieve__h | 1.8k | — |
-| [Gothic Victorian Carriage](cases/gothic-victorian-carriage.md) | 3D objects | @thebuggeddev | 1.8k | — |
-| [Argon Motion Tennis](cases/argon-motion-tennis.md) | Games | @ammaar | 1.5k | — |
-| [Interactive Museum of Apple Computers](cases/interactive-museum-of-apple-computers.md) | Interfaces & web | @venturetwins | 1.4k | — |
-| [Battle Helicopter](cases/battle-helicopter.md) | Games | @thtbee_ | 1.2k | — |
-| [3D City on IPhone](cases/3d-city-on-iphone.md) | 3D worlds | @birdabo | 810 | — |
-| [Jupiter Moog Synthesizer](cases/jupiter-moog-synthesizer.md) | Interfaces & web | @maxescu | 743 | — |
-| [Seaplane on Water](cases/seaplane-on-water.md) | 3D objects | @LuminaBench | 617 | — |
-| [Kinetic Typography](cases/kinetic-typography.md) | Animation & video | @sundarpichai | 611 | — |
-| [Interactive Island and Sailboat](cases/interactive-island-and-sailboat.md) | 3D worlds | @ai_for_success | 568 | — |
-| [Fluffy Pumpkin with Real-Time Fur Physics](cases/fluffy-pumpkin-with-real-time-fur-physics.md) | 3D objects | @thebuggeddev | 551 | — |
-| [Inside the Eye of Argon](cases/inside-the-eye-of-argon.md) | Animation & video | @chetaslua | 549 | — |
-| [Saab 900 Simulator in Blender and Godot](cases/saab-900-simulator-in-blender-and-godot.md) | Games | @bijanbowen | 485 | — |
-| [Video Synthesizer](cases/video-synthesizer.md) | Interfaces & web | @joshwoodward | 459 | — |
-| [Frieren Drawing and Music](cases/frieren-drawing-and-music.md) | 2D graphics | @notjazii | 425 | — |
-| [Mars Data Explorer](cases/mars-data-explorer.md) | Interfaces & web | @sundarpichai | 411 | — |
-| [Flutter Car Infotainment](cases/flutter-car-infotainment.md) | Interfaces & web | @algebrandon | 410 | — |
-| [Illustration to SVG](cases/illustration-to-svg.md) | 2D graphics | @jammaru_lab | 378 | — |
-| [Imminence Game](cases/imminence-game.md) | Games | @emollick | 367 | — |
-| [3D Rube Goldberg Machine](cases/3d-rube-goldberg-machine.md) | Simulations & effects | @MatthewBerman | 355 | — |
-| [Argon Trailer](cases/argon-trailer.md) | Animation & video | @genevieve__h | 346 | — |
-| [Fourier Epicycles — Einstein](cases/fourier-epicycles-einstein.md) | 2D graphics | @osanseviero | 343 | — |
-| [Fourier Epicycles — Mona Lisa](cases/fourier-epicycles-mona-lisa.md) | 2D graphics | @fofrAI | 342 | — |
-| [Mechanical Bee](cases/mechanical-bee.md) | 3D objects | @NovaXCode | 341 | — |
-| [Banana Test](cases/banana-test.md) | Animation & video | @AdamHoltererer | 312 | — |
-| [The Daily Life of a Bee](cases/the-daily-life-of-a-bee.md) | Animation & video | @thtbee_ | 312 | — |
-| [Kestrel K1 Humanoid Robot](cases/kestrel-k1-humanoid-robot.md) | 3D objects | @thtbee_ | 301 | — |
-| [USS Enterprise in Blender](cases/uss-enterprise-in-blender.md) | 3D objects | @DeryaTR_ | 265 | — |
-| [Interactive String Art Demonstration](cases/interactive-string-art-demonstration.md) | Simulations & effects | @vamsibatchuk | 250 | — |
-| [Floating Islands and Voxel Pagoda](cases/floating-islands-and-voxel-pagoda.md) | 3D worlds | @thtbee_ | 243 | — |
-| [Minecraft in 19 Minutes](cases/minecraft-in-19-minutes.md) | Games | @notjazii | 240 | — |
-| [Voxel Mercedes AMG F1 Car](cases/voxel-mercedes-amg-f1-car.md) | 3D objects | @HarshithLucky3 | 221 | — |
-| [Castle](cases/castle.md) | 3D objects | @doe_naps | 210 | — |
-| [SNES Donut Shop](cases/snes-donut-shop.md) | Games | @venturetwins | 207 | — |
-| [Station in Blender](cases/station-in-blender.md) | 3D worlds | @yachimat_manga | 194 | — |
-| [Blender Shrine](cases/blender-shrine.md) | 3D worlds | @npaka123 | 190 | — |
-| [Voxel Dragon Flying Over a Temple](cases/voxel-dragon-flying-over-a-temple.md) | 3D objects | @HarshithLucky3 | 189 | — |
-| [Sunlit Library with a Python Ray Tracer](cases/sunlit-library-with-a-python-ray-tracer.md) | Games | @fofrAI | 186 | — |
-| [Japanese Pagoda — Google Demo Clip](cases/japanese-pagoda-google-demo-clip.md) | 3D worlds | @LexnLin | 183 | — |
-| [Rickroll](cases/rickroll.md) | Animation & video | @Stefan_3D_AI | 172 | — |
-| [Gemini Motion Graphics with HyperFrames](cases/gemini-motion-graphics-with-hyperframes.md) | Animation & video | @athrix_codes | 160 | — |
-| [Manhattan Oil Painting in Code](cases/manhattan-oil-painting-in-code.md) | 2D graphics | @_philschmid | 150 | — |
-| [SVG Cartoon Animation](cases/svg-cartoon-animation.md) | 2D graphics | @HarshithLucky3 | 145 | — |
-| [JavaScript Art of Argon](cases/javascript-art-of-argon.md) | Simulations & effects | @HarshithLucky3 | 135 | — |
-| [Lantern-Lit Autumn Garden Walk](cases/lantern-lit-autumn-garden-walk.md) | 3D worlds | @taiyo_ai_gakuse | 130 | — |
-| [Gummy Bears in Antigravity](cases/gummy-bears-in-antigravity.md) | Simulations & effects | @shpotes | 127 | — |
-| [Procedural Three.js Alpine Town](cases/procedural-three-js-alpine-town.md) | 3D worlds | @LexnLin | 126 | — |
-| [Motion Graphics and Code-Generated BGM](cases/motion-graphics-and-code-generated-bgm.md) | Animation & video | @Dontgiveup_26 | 108 | — |
-| [ECLIPSE — 3D Cinematic Title Sequence](cases/eclipse-3d-cinematic-title-sequence.md) | Animation & video | @pankajkumar_dev | 107 | — |
-| [Voxel BMW M4 CS Flying in the Air](cases/voxel-bmw-m4-cs-flying-in-the-air.md) | 3D objects | @HarshithLucky3 | 106 | — |
-| [Wildfires and Tectonic Shockwaves](cases/wildfires-and-tectonic-shockwaves.md) | Simulations & effects | @maxescu | 106 | — |
-| [Generate a Personalized Retro Arcade Game](cases/generate-a-personalized-retro-arcade-game.md) | Games | @GoogleAI | 105 | — |
-| [Dot Test — Character Sprite Transformations](cases/dot-test-character-sprite-transformations.md) | 2D graphics | @benchmark_lb900 | 104 | — |
-| [Tendon Robot Hand](cases/tendon-robot-hand.md) | 3D objects | @HarshithLucky3 | 102 | — |
+| Preview | Work | Category | Author | Likes | Bookmarks |
+|---|---|---|---|---|---|
+| <a href="https://www.evalcases.com/cases/fourier-epicycles-cycling-pelican"><img src="https://files.evalcases.com/cases/fourier-epicycles-cycling-pelican/cover-09940733e6b2.webp" width="240" alt="Fourier Epicycles — Cycling Pelican"></a> | [Fourier Epicycles — Cycling Pelican](cases/fourier-epicycles-cycling-pelican.md) | 2D graphics | @fofrAI | 8.4k | — |
+| <a href="https://www.evalcases.com/cases/pixel-cad-exploded-view"><img src="https://files.evalcases.com/cases/pixel-cad-exploded-view/cover-fa0bca315227.webp" width="240" alt="Pixel CAD Exploded View"></a> | [Pixel CAD Exploded View](cases/pixel-cad-exploded-view.md) | 3D objects | @sundarpichai | 6.9k | — |
+| <a href="https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles"><img src="https://files.evalcases.com/cases/wizard-chess-with-animated-piece-battles/cover-87e98d97b56e.webp" width="240" alt="Wizard Chess with Animated Piece Battles"></a> | [Wizard Chess with Animated Piece Battles](cases/wizard-chess-with-animated-piece-battles.md) | Games | @demishassabis | 5.2k | — |
+| <a href="https://www.evalcases.com/cases/534-code-paintings"><img src="https://files.evalcases.com/cases/534-code-paintings/cover-7207e2a857af.webp" width="240" alt="534 Code Paintings"></a> | [534 Code Paintings](cases/534-code-paintings.md) | 2D graphics | @kickingkeys | 2.5k | — |
+| <a href="https://www.evalcases.com/cases/desk-racer-a-home-office-racing-game"><img src="https://files.evalcases.com/cases/desk-racer-a-home-office-racing-game/cover-9d1e5f0ae3a1.webp" width="240" alt="Desk Racer — A Home Office Racing Game"></a> | [Desk Racer — A Home Office Racing Game](cases/desk-racer-a-home-office-racing-game.md) | Games | @genevieve__h | 1.8k | — |
+| <a href="https://www.evalcases.com/cases/gothic-victorian-carriage"><img src="https://files.evalcases.com/cases/gothic-victorian-carriage/cover-b435b635dd9f.webp" width="240" alt="Gothic Victorian Carriage"></a> | [Gothic Victorian Carriage](cases/gothic-victorian-carriage.md) | 3D objects | @thebuggeddev | 1.8k | — |
+| <a href="https://www.evalcases.com/cases/argon-motion-tennis"><img src="https://files.evalcases.com/cases/argon-motion-tennis/cover-76285cac6eac.webp" width="240" alt="Argon Motion Tennis"></a> | [Argon Motion Tennis](cases/argon-motion-tennis.md) | Games | @ammaar | 1.5k | — |
+| <a href="https://www.evalcases.com/cases/interactive-museum-of-apple-computers"><img src="https://files.evalcases.com/cases/interactive-museum-of-apple-computers/cover-6710c6530391.webp" width="240" alt="Interactive Museum of Apple Computers"></a> | [Interactive Museum of Apple Computers](cases/interactive-museum-of-apple-computers.md) | Interfaces & web | @venturetwins | 1.4k | — |
+| <a href="https://www.evalcases.com/cases/battle-helicopter"><img src="https://files.evalcases.com/cases/battle-helicopter/cover-88524c0072d0.webp" width="240" alt="Battle Helicopter"></a> | [Battle Helicopter](cases/battle-helicopter.md) | Games | @thtbee_ | 1.2k | — |
+| <a href="https://www.evalcases.com/cases/3d-city-on-iphone"><img src="https://files.evalcases.com/cases/3d-city-on-iphone/cover-7f50652f346c.webp" width="240" alt="3D City on IPhone"></a> | [3D City on IPhone](cases/3d-city-on-iphone.md) | 3D worlds | @birdabo | 810 | — |
+| <a href="https://www.evalcases.com/cases/jupiter-moog-synthesizer"><img src="https://files.evalcases.com/cases/jupiter-moog-synthesizer/cover-53d3530f5855.webp" width="240" alt="Jupiter Moog Synthesizer"></a> | [Jupiter Moog Synthesizer](cases/jupiter-moog-synthesizer.md) | Interfaces & web | @maxescu | 743 | — |
+| <a href="https://www.evalcases.com/cases/seaplane-on-water"><img src="https://files.evalcases.com/cases/seaplane-on-water/cover-ca3e2bcfe274.webp" width="240" alt="Seaplane on Water"></a> | [Seaplane on Water](cases/seaplane-on-water.md) | 3D objects | @LuminaBench | 617 | — |
+| <a href="https://www.evalcases.com/cases/kinetic-typography"><img src="https://files.evalcases.com/cases/kinetic-typography/cover-f8911927f6b6.webp" width="240" alt="Kinetic Typography"></a> | [Kinetic Typography](cases/kinetic-typography.md) | Animation & video | @sundarpichai | 611 | — |
+| <a href="https://www.evalcases.com/cases/interactive-island-and-sailboat"><img src="https://files.evalcases.com/cases/interactive-island-and-sailboat/cover-84a8920b25be.webp" width="240" alt="Interactive Island and Sailboat"></a> | [Interactive Island and Sailboat](cases/interactive-island-and-sailboat.md) | 3D worlds | @ai_for_success | 568 | — |
+| <a href="https://www.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics"><img src="https://files.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics/cover-6875ea0a9d92.webp" width="240" alt="Fluffy Pumpkin with Real-Time Fur Physics"></a> | [Fluffy Pumpkin with Real-Time Fur Physics](cases/fluffy-pumpkin-with-real-time-fur-physics.md) | 3D objects | @thebuggeddev | 551 | — |
+| <a href="https://www.evalcases.com/cases/inside-the-eye-of-argon"><img src="https://files.evalcases.com/cases/inside-the-eye-of-argon/cover-0f6ba01f0fc6.webp" width="240" alt="Inside the Eye of Argon"></a> | [Inside the Eye of Argon](cases/inside-the-eye-of-argon.md) | Animation & video | @chetaslua | 549 | — |
+| <a href="https://www.evalcases.com/cases/saab-900-simulator-in-blender-and-godot"><img src="https://files.evalcases.com/cases/saab-900-simulator-in-blender-and-godot/cover-88af328c8baf.webp" width="240" alt="Saab 900 Simulator in Blender and Godot"></a> | [Saab 900 Simulator in Blender and Godot](cases/saab-900-simulator-in-blender-and-godot.md) | Games | @bijanbowen | 485 | — |
+| <a href="https://www.evalcases.com/cases/video-synthesizer"><img src="https://files.evalcases.com/cases/video-synthesizer/cover-3ddc3941c413.webp" width="240" alt="Video Synthesizer"></a> | [Video Synthesizer](cases/video-synthesizer.md) | Interfaces & web | @joshwoodward | 459 | — |
+| <a href="https://www.evalcases.com/cases/frieren-drawing-and-music"><img src="https://files.evalcases.com/cases/frieren-drawing-and-music/cover-760c5563a8b5.webp" width="240" alt="Frieren Drawing and Music"></a> | [Frieren Drawing and Music](cases/frieren-drawing-and-music.md) | 2D graphics | @notjazii | 425 | — |
+| <a href="https://www.evalcases.com/cases/mars-data-explorer"><img src="https://files.evalcases.com/cases/mars-data-explorer/cover-d978390e28ea.webp" width="240" alt="Mars Data Explorer"></a> | [Mars Data Explorer](cases/mars-data-explorer.md) | Interfaces & web | @sundarpichai | 411 | — |
+| <a href="https://www.evalcases.com/cases/flutter-car-infotainment"><img src="https://files.evalcases.com/cases/flutter-car-infotainment/cover-f2902a131756.webp" width="240" alt="Flutter Car Infotainment"></a> | [Flutter Car Infotainment](cases/flutter-car-infotainment.md) | Interfaces & web | @algebrandon | 410 | — |
+| <a href="https://www.evalcases.com/cases/illustration-to-svg"><img src="https://files.evalcases.com/cases/illustration-to-svg/cover-031d8d789c4a.webp" width="240" alt="Illustration to SVG"></a> | [Illustration to SVG](cases/illustration-to-svg.md) | 2D graphics | @jammaru_lab | 378 | — |
+| <a href="https://www.evalcases.com/cases/imminence-game"><img src="https://files.evalcases.com/cases/imminence-game/cover-5da9e7d72530.webp" width="240" alt="Imminence Game"></a> | [Imminence Game](cases/imminence-game.md) | Games | @emollick | 367 | — |
+| <a href="https://www.evalcases.com/cases/3d-rube-goldberg-machine"><img src="https://files.evalcases.com/cases/3d-rube-goldberg-machine/cover-12929aca596c.webp" width="240" alt="3D Rube Goldberg Machine"></a> | [3D Rube Goldberg Machine](cases/3d-rube-goldberg-machine.md) | Simulations & effects | @MatthewBerman | 355 | — |
+| <a href="https://www.evalcases.com/cases/argon-trailer"><img src="https://files.evalcases.com/cases/argon-trailer/cover-f70d7ea3f6ad.webp" width="240" alt="Argon Trailer"></a> | [Argon Trailer](cases/argon-trailer.md) | Animation & video | @genevieve__h | 346 | — |
+| <a href="https://www.evalcases.com/cases/fourier-epicycles-einstein"><img src="https://files.evalcases.com/cases/fourier-epicycles-einstein/cover-aa04d0af1fad.webp" width="240" alt="Fourier Epicycles — Einstein"></a> | [Fourier Epicycles — Einstein](cases/fourier-epicycles-einstein.md) | 2D graphics | @osanseviero | 343 | — |
+| <a href="https://www.evalcases.com/cases/fourier-epicycles-mona-lisa"><img src="https://files.evalcases.com/cases/fourier-epicycles-mona-lisa/cover-656f207aac4d.webp" width="240" alt="Fourier Epicycles — Mona Lisa"></a> | [Fourier Epicycles — Mona Lisa](cases/fourier-epicycles-mona-lisa.md) | 2D graphics | @fofrAI | 342 | — |
+| <a href="https://www.evalcases.com/cases/mechanical-bee"><img src="https://files.evalcases.com/cases/mechanical-bee/cover-9bc45418de32.webp" width="240" alt="Mechanical Bee"></a> | [Mechanical Bee](cases/mechanical-bee.md) | 3D objects | @NovaXCode | 341 | — |
+| <a href="https://www.evalcases.com/cases/banana-test"><img src="https://files.evalcases.com/cases/banana-test/cover-49b92727aa00.webp" width="240" alt="Banana Test"></a> | [Banana Test](cases/banana-test.md) | Animation & video | @AdamHoltererer | 312 | — |
+| <a href="https://www.evalcases.com/cases/the-daily-life-of-a-bee"><img src="https://files.evalcases.com/cases/the-daily-life-of-a-bee/cover-7ed2127283e5.webp" width="240" alt="The Daily Life of a Bee"></a> | [The Daily Life of a Bee](cases/the-daily-life-of-a-bee.md) | Animation & video | @thtbee_ | 312 | — |
+| <a href="https://www.evalcases.com/cases/kestrel-k1-humanoid-robot"><img src="https://files.evalcases.com/cases/kestrel-k1-humanoid-robot/cover-bec06198c525.webp" width="240" alt="Kestrel K1 Humanoid Robot"></a> | [Kestrel K1 Humanoid Robot](cases/kestrel-k1-humanoid-robot.md) | 3D objects | @thtbee_ | 301 | — |
+| <a href="https://www.evalcases.com/cases/uss-enterprise-in-blender"><img src="https://files.evalcases.com/cases/uss-enterprise-in-blender/cover-4d8c30e4c827.webp" width="240" alt="USS Enterprise in Blender"></a> | [USS Enterprise in Blender](cases/uss-enterprise-in-blender.md) | 3D objects | @DeryaTR_ | 265 | — |
+| <a href="https://www.evalcases.com/cases/interactive-string-art-demonstration"><img src="https://files.evalcases.com/cases/interactive-string-art-demonstration/cover-972d7108fb77.webp" width="240" alt="Interactive String Art Demonstration"></a> | [Interactive String Art Demonstration](cases/interactive-string-art-demonstration.md) | Simulations & effects | @vamsibatchuk | 250 | — |
+| <a href="https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda"><img src="https://files.evalcases.com/cases/floating-islands-and-voxel-pagoda/cover-a89528cfc9fe.webp" width="240" alt="Floating Islands and Voxel Pagoda"></a> | [Floating Islands and Voxel Pagoda](cases/floating-islands-and-voxel-pagoda.md) | 3D worlds | @thtbee_ | 243 | — |
+| <a href="https://www.evalcases.com/cases/minecraft-in-19-minutes"><img src="https://files.evalcases.com/cases/minecraft-in-19-minutes/cover-b77984f8c523.webp" width="240" alt="Minecraft in 19 Minutes"></a> | [Minecraft in 19 Minutes](cases/minecraft-in-19-minutes.md) | Games | @notjazii | 240 | — |
+| <a href="https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car"><img src="https://files.evalcases.com/cases/voxel-mercedes-amg-f1-car/cover-5418b06a7c22.webp" width="240" alt="Voxel Mercedes AMG F1 Car"></a> | [Voxel Mercedes AMG F1 Car](cases/voxel-mercedes-amg-f1-car.md) | 3D objects | @HarshithLucky3 | 221 | — |
+| <a href="https://www.evalcases.com/cases/castle"><img src="https://files.evalcases.com/cases/castle/cover-ebdc241390dc.webp" width="240" alt="Castle"></a> | [Castle](cases/castle.md) | 3D objects | @doe_naps | 210 | — |
+| <a href="https://www.evalcases.com/cases/snes-donut-shop"><img src="https://files.evalcases.com/cases/snes-donut-shop/cover-f1faf2c23acb.webp" width="240" alt="SNES Donut Shop"></a> | [SNES Donut Shop](cases/snes-donut-shop.md) | Games | @venturetwins | 207 | — |
+| <a href="https://www.evalcases.com/cases/station-in-blender"><img src="https://files.evalcases.com/cases/station-in-blender/cover-e3561119712e.webp" width="240" alt="Station in Blender"></a> | [Station in Blender](cases/station-in-blender.md) | 3D worlds | @yachimat_manga | 194 | — |
+| <a href="https://www.evalcases.com/cases/blender-shrine"><img src="https://files.evalcases.com/cases/blender-shrine/cover-97d53f51cfec.webp" width="240" alt="Blender Shrine"></a> | [Blender Shrine](cases/blender-shrine.md) | 3D worlds | @npaka123 | 190 | — |
+| <a href="https://www.evalcases.com/cases/voxel-dragon-flying-over-a-temple"><img src="https://files.evalcases.com/cases/voxel-dragon-flying-over-a-temple/cover-b4ad7c70413e.webp" width="240" alt="Voxel Dragon Flying Over a Temple"></a> | [Voxel Dragon Flying Over a Temple](cases/voxel-dragon-flying-over-a-temple.md) | 3D objects | @HarshithLucky3 | 189 | — |
+| <a href="https://www.evalcases.com/cases/sunlit-library-with-a-python-ray-tracer"><img src="https://files.evalcases.com/cases/sunlit-library-with-a-python-ray-tracer/cover-1af9b6f499cc.webp" width="240" alt="Sunlit Library with a Python Ray Tracer"></a> | [Sunlit Library with a Python Ray Tracer](cases/sunlit-library-with-a-python-ray-tracer.md) | Games | @fofrAI | 186 | — |
+| <a href="https://www.evalcases.com/cases/japanese-pagoda-google-demo-clip"><img src="https://files.evalcases.com/cases/japanese-pagoda-google-demo-clip/cover-ef8e1a5ac10e.webp" width="240" alt="Japanese Pagoda — Google Demo Clip"></a> | [Japanese Pagoda — Google Demo Clip](cases/japanese-pagoda-google-demo-clip.md) | 3D worlds | @LexnLin | 183 | — |
+| <a href="https://www.evalcases.com/cases/rickroll"><img src="https://files.evalcases.com/cases/rickroll/cover-911fb3efa1e6.webp" width="240" alt="Rickroll"></a> | [Rickroll](cases/rickroll.md) | Animation & video | @Stefan_3D_AI | 172 | — |
+| <a href="https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes"><img src="https://files.evalcases.com/cases/gemini-motion-graphics-with-hyperframes/cover-4c020cdb4d8d.webp" width="240" alt="Gemini Motion Graphics with HyperFrames"></a> | [Gemini Motion Graphics with HyperFrames](cases/gemini-motion-graphics-with-hyperframes.md) | Animation & video | @athrix_codes | 160 | — |
+| <a href="https://www.evalcases.com/cases/manhattan-oil-painting-in-code"><img src="https://files.evalcases.com/cases/manhattan-oil-painting-in-code/cover-c6579145a6d1.webp" width="240" alt="Manhattan Oil Painting in Code"></a> | [Manhattan Oil Painting in Code](cases/manhattan-oil-painting-in-code.md) | 2D graphics | @_philschmid | 150 | — |
+| <a href="https://www.evalcases.com/cases/svg-cartoon-animation"><img src="https://files.evalcases.com/cases/svg-cartoon-animation/cover-89f3c1dc0fff.webp" width="240" alt="SVG Cartoon Animation"></a> | [SVG Cartoon Animation](cases/svg-cartoon-animation.md) | 2D graphics | @HarshithLucky3 | 145 | — |
+| <a href="https://www.evalcases.com/cases/javascript-art-of-argon"><img src="https://files.evalcases.com/cases/javascript-art-of-argon/cover-5d47150a7dd1.webp" width="240" alt="JavaScript Art of Argon"></a> | [JavaScript Art of Argon](cases/javascript-art-of-argon.md) | Simulations & effects | @HarshithLucky3 | 135 | — |
+| <a href="https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk"><img src="https://files.evalcases.com/cases/lantern-lit-autumn-garden-walk/cover-2a9351ff35d2.webp" width="240" alt="Lantern-Lit Autumn Garden Walk"></a> | [Lantern-Lit Autumn Garden Walk](cases/lantern-lit-autumn-garden-walk.md) | 3D worlds | @taiyo_ai_gakuse | 130 | — |
+| <a href="https://www.evalcases.com/cases/gummy-bears-in-antigravity"><img src="https://files.evalcases.com/cases/gummy-bears-in-antigravity/cover-e37580806a93.webp" width="240" alt="Gummy Bears in Antigravity"></a> | [Gummy Bears in Antigravity](cases/gummy-bears-in-antigravity.md) | Simulations & effects | @shpotes | 127 | — |
+| <a href="https://www.evalcases.com/cases/procedural-three-js-alpine-town"><img src="https://files.evalcases.com/cases/procedural-three-js-alpine-town/cover-39885c55df88.webp" width="240" alt="Procedural Three.js Alpine Town"></a> | [Procedural Three.js Alpine Town](cases/procedural-three-js-alpine-town.md) | 3D worlds | @LexnLin | 126 | — |
+| <a href="https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm"><img src="https://files.evalcases.com/cases/motion-graphics-and-code-generated-bgm/cover-dbd5ed2facb6.webp" width="240" alt="Motion Graphics and Code-Generated BGM"></a> | [Motion Graphics and Code-Generated BGM](cases/motion-graphics-and-code-generated-bgm.md) | Animation & video | @Dontgiveup_26 | 108 | — |
+| <a href="https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence"><img src="https://files.evalcases.com/cases/eclipse-3d-cinematic-title-sequence/cover-bfd921cd763f.webp" width="240" alt="ECLIPSE — 3D Cinematic Title Sequence"></a> | [ECLIPSE — 3D Cinematic Title Sequence](cases/eclipse-3d-cinematic-title-sequence.md) | Animation & video | @pankajkumar_dev | 107 | — |
+| <a href="https://www.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air"><img src="https://files.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air/cover-07f29b7c3f1f.webp" width="240" alt="Voxel BMW M4 CS Flying in the Air"></a> | [Voxel BMW M4 CS Flying in the Air](cases/voxel-bmw-m4-cs-flying-in-the-air.md) | 3D objects | @HarshithLucky3 | 106 | — |
+| <a href="https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves"><img src="https://files.evalcases.com/cases/wildfires-and-tectonic-shockwaves/cover-13271fc8b189.webp" width="240" alt="Wildfires and Tectonic Shockwaves"></a> | [Wildfires and Tectonic Shockwaves](cases/wildfires-and-tectonic-shockwaves.md) | Simulations & effects | @maxescu | 106 | — |
+| <a href="https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game"><img src="https://files.evalcases.com/cases/generate-a-personalized-retro-arcade-game/cover-bb9fdd0eb989.webp" width="240" alt="Generate a Personalized Retro Arcade Game"></a> | [Generate a Personalized Retro Arcade Game](cases/generate-a-personalized-retro-arcade-game.md) | Games | @GoogleAI | 105 | — |
+| <a href="https://www.evalcases.com/cases/dot-test-character-sprite-transformations"><img src="https://files.evalcases.com/cases/dot-test-character-sprite-transformations/cover-1381409f7fa3.webp" width="240" alt="Dot Test — Character Sprite Transformations"></a> | [Dot Test — Character Sprite Transformations](cases/dot-test-character-sprite-transformations.md) | 2D graphics | @benchmark_lb900 | 104 | — |
+| <a href="https://www.evalcases.com/cases/tendon-robot-hand"><img src="https://files.evalcases.com/cases/tendon-robot-hand/cover-6a54020ac17c.webp" width="240" alt="Tendon Robot Hand"></a> | [Tendon Robot Hand](cases/tendon-robot-hand.md) | 3D objects | @HarshithLucky3 | 102 | — |
 
 ## Comparisons (2)
 
 Gemini 4 Argon side by side with other models. Each comparison also appears in the other models' repos.
 
-| Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|
-| [Bicycle Animation Across Three Models](comparisons/carbon-bicycle-animation-three-models.md) | 3D objects | @AI_Screening | 585 | — |
-| [Nine-Cylinder Radial Engine](comparisons/carbon-radial-engine-comparison.md) | 3D objects | @olezhavich | 337 | — |
+| Preview | Work | Category | Author | Likes | Bookmarks |
+|---|---|---|---|---|---|
+| <a href="https://www.evalcases.com/cases/carbon-bicycle-animation-three-models"><img src="https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-poster-7057bb89bc37.jpg" width="240" alt="Bicycle Animation Across Three Models"></a> | [Bicycle Animation Across Three Models](comparisons/carbon-bicycle-animation-three-models.md) | 3D objects | @AI_Screening | 585 | — |
+| <a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="https://files.evalcases.com/cases/carbon-radial-engine-comparison/video-1-poster-141b74a27b2b.jpg" width="240" alt="Nine-Cylinder Radial Engine"></a> | [Nine-Cylinder Radial Engine](comparisons/carbon-radial-engine-comparison.md) | 3D objects | @olezhavich | 337 | — |
 
 ## What gets in
 

@@ -13,9 +13,9 @@ A bicycle animation compared side by side across Gemini 4 Carbon, Gemini 4 Argon
 
 ## Side-by-side output
 
-[![Bicycle Animation Across Three Models — play on EvalCases](https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-poster-7057bb89bc37.jpg)](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
+[![Bicycle Animation Across Three Models — watch on EvalCases](https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-poster-7057bb89bc37.jpg)](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models) · [Video file](https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-8624f2beec3e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
 
 ## What the author said
 
