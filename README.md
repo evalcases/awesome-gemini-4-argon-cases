@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/gemini-4-argon"><img src="assets/banner.png" width="100%" alt="Gemini 4 Argon examples &amp; prompts on VibeBench"></a>
+
 # Awesome Gemini 4 Argon cases: examples & prompts
 
 The best real-world Gemini 4 Argon outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
