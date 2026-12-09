@@ -13,9 +13,9 @@ Argon Airspace: a game built with Gemini 4 Argon, shown in a 35-second recording
 
 ## Output
 
-[![Argon Airspace](https://files.evalcases.com/cases/argon-airspace/cover-03b790524c48.webp)](https://www.evalcases.com/cases/argon-airspace)
+[![Argon Airspace — watch on VibeBench](https://files.evalcases.com/cases/argon-airspace/x-image-963c8e2b0da7.jpg)](https://www.evalcases.com/cases/argon-airspace)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/argon-airspace)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/argon-airspace)
 
 **Note:** Via @ammaar on X.
 

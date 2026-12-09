@@ -13,9 +13,9 @@ ASCII Tree: a code-generated animation built with Gemini 4 Argon, shown in a 32-
 
 ## Output
 
-[![ASCII Tree](../assets/ascii-tree.jpg)](https://www.evalcases.com/cases/ascii-tree)
+[![ASCII Tree — watch on VibeBench](../assets/ascii-tree.jpg)](https://www.evalcases.com/cases/ascii-tree)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/ascii-tree)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ascii-tree)
 
 **Note:** Via @blueemi99 on X.
 

@@ -13,9 +13,9 @@
 
 ## Output
 
-[![3D City on IPhone](https://files.evalcases.com/cases/3d-city-on-iphone/cover-7f50652f346c.webp)](https://www.evalcases.com/cases/3d-city-on-iphone)
+[![3D City on IPhone — watch on VibeBench](https://files.evalcases.com/cases/3d-city-on-iphone/x-image-094454f48500.jpg)](https://www.evalcases.com/cases/3d-city-on-iphone)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/3d-city-on-iphone)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/3d-city-on-iphone)
 
 **Note:** Via @birdabo on X.
 

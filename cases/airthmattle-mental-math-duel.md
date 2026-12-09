@@ -13,9 +13,9 @@ AirthMattle: Mental Math Duel: a game built with Gemini 4 Argon, shown in a 15-s
 
 ## Output
 
-[![AirthMattle: Mental Math Duel](https://files.evalcases.com/cases/airthmattle-mental-math-duel/cover-bb4a11fa8f0f.webp)](https://www.evalcases.com/cases/airthmattle-mental-math-duel)
+[![AirthMattle: Mental Math Duel — watch on VibeBench](https://files.evalcases.com/cases/airthmattle-mental-math-duel/x-image-00ebf84c2449.jpg)](https://www.evalcases.com/cases/airthmattle-mental-math-duel)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/airthmattle-mental-math-duel)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/airthmattle-mental-math-duel)
 
 **Note:** Via @sapienskid on X.
 

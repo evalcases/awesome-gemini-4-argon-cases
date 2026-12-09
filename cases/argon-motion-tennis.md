@@ -13,9 +13,9 @@ Argon Motion Tennis: a game built with Gemini 4 Argon, shown in an 84-second rec
 
 ## Output
 
-[![Argon Motion Tennis](https://files.evalcases.com/cases/argon-motion-tennis/cover-76285cac6eac.webp)](https://www.evalcases.com/cases/argon-motion-tennis)
+[![Argon Motion Tennis — watch on VibeBench](https://files.evalcases.com/cases/argon-motion-tennis/x-image-abf690fe4ead.jpg)](https://www.evalcases.com/cases/argon-motion-tennis)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/argon-motion-tennis)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/argon-motion-tennis)
 
 **Note:** Via @ammaar on X.
 

@@ -13,9 +13,9 @@ Argon Valley: a game built with Gemini 4 Argon, shown in a 25-second recording s
 
 ## Output
 
-[![Argon Valley](https://files.evalcases.com/cases/argon-valley/cover-6b016d9ccee0.webp)](https://www.evalcases.com/cases/argon-valley)
+[![Argon Valley — watch on VibeBench](https://files.evalcases.com/cases/argon-valley/x-image-9ff5b6ac88d5.jpg)](https://www.evalcases.com/cases/argon-valley)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/argon-valley)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/argon-valley)
 
 **Note:** Via @ammaar on X.
 

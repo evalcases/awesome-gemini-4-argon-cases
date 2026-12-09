@@ -13,9 +13,9 @@
 
 ## Output
 
-[![534 Code Paintings](https://files.evalcases.com/cases/534-code-paintings/cover-7207e2a857af.webp)](https://www.evalcases.com/cases/534-code-paintings)
+[![534 Code Paintings — watch on VibeBench](https://files.evalcases.com/cases/534-code-paintings/x-image-aa45ec68c7bd.jpg)](https://www.evalcases.com/cases/534-code-paintings)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/534-code-paintings)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/534-code-paintings)
 
 **Note:** Via @kickingkeys on X.
 

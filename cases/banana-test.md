@@ -13,9 +13,9 @@ Banana Test: a code-generated animation built with Gemini 4 Argon, shown in a 12
 
 ## Output
 
-[![Banana Test](https://files.evalcases.com/cases/banana-test/cover-49b92727aa00.webp)](https://www.evalcases.com/cases/banana-test)
+[![Banana Test — watch on VibeBench](https://files.evalcases.com/cases/banana-test/x-image-77d0ba199027.jpg)](https://www.evalcases.com/cases/banana-test)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/banana-test)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/banana-test)
 
 **Note:** Via @AdamHoltererer on X.
 

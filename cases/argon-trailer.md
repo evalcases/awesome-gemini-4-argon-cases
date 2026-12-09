@@ -13,9 +13,9 @@ Argon Trailer: a code-generated animation built with Gemini 4 Argon, shown in a 
 
 ## Output
 
-[![Argon Trailer](https://files.evalcases.com/cases/argon-trailer/cover-f70d7ea3f6ad.webp)](https://www.evalcases.com/cases/argon-trailer)
+[![Argon Trailer — watch on VibeBench](https://files.evalcases.com/cases/argon-trailer/x-image-69e08dcc49b8.jpg)](https://www.evalcases.com/cases/argon-trailer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/argon-trailer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/argon-trailer)
 
 **Note:** Via @genevieve__h on X. Argon used supplied launch assets and HyperFrames; music uses Lyria.
 

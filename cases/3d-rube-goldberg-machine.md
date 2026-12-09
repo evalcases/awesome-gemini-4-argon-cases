@@ -13,9 +13,9 @@
 
 ## Output
 
-[![3D Rube Goldberg Machine](https://files.evalcases.com/cases/3d-rube-goldberg-machine/cover-12929aca596c.webp)](https://www.evalcases.com/cases/3d-rube-goldberg-machine)
+[![3D Rube Goldberg Machine — watch on VibeBench](https://files.evalcases.com/cases/3d-rube-goldberg-machine/x-image-50d7c5f695e1.jpg)](https://www.evalcases.com/cases/3d-rube-goldberg-machine)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/3d-rube-goldberg-machine)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/3d-rube-goldberg-machine)
 
 **Note:** Via @MatthewBerman on X.
 

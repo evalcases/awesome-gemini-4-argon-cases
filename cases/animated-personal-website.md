@@ -19,9 +19,9 @@ Create a clean website about yourself, it should be modern, avoid ai slop and us
 
 ## Output
 
-[![Animated Personal Website](https://files.evalcases.com/cases/animated-personal-website/cover-ba02880069cb.webp)](https://www.evalcases.com/cases/animated-personal-website)
+[![Animated Personal Website — watch on VibeBench](https://files.evalcases.com/cases/animated-personal-website/x-image-fecf7937797e.jpg)](https://www.evalcases.com/cases/animated-personal-website)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/animated-personal-website)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/animated-personal-website)
 
 **Note:** Via @LexnLin on X.
 

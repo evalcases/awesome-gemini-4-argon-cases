@@ -13,9 +13,9 @@ Arabic Motion Graphics: a code-generated animation built with Gemini 4 Argon, sh
 
 ## Output
 
-[![Arabic Motion Graphics](https://files.evalcases.com/cases/arabic-motion-graphics/cover-1e3fa96e2d65.webp)](https://www.evalcases.com/cases/arabic-motion-graphics)
+[![Arabic Motion Graphics — watch on VibeBench](https://files.evalcases.com/cases/arabic-motion-graphics/x-image-9528562dd7f4.jpg)](https://www.evalcases.com/cases/arabic-motion-graphics)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/arabic-motion-graphics)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/arabic-motion-graphics)
 
 **Note:** Via @tu_u_k on X.
 

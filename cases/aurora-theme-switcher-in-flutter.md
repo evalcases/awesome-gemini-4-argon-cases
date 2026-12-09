@@ -13,9 +13,9 @@ Aurora Theme Switcher in Flutter: an interactive experience built with Gemini 4 
 
 ## Output
 
-[![Aurora Theme Switcher in Flutter](https://files.evalcases.com/cases/aurora-theme-switcher-in-flutter/cover-fe8e7d060ecb.webp)](https://www.evalcases.com/cases/aurora-theme-switcher-in-flutter)
+[![Aurora Theme Switcher in Flutter — watch on VibeBench](https://files.evalcases.com/cases/aurora-theme-switcher-in-flutter/x-image-1e1a5192f14b.jpg)](https://www.evalcases.com/cases/aurora-theme-switcher-in-flutter)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/aurora-theme-switcher-in-flutter)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aurora-theme-switcher-in-flutter)
 
 **Note:** Via @ulusoyapps on X.
 
