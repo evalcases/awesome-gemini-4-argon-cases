@@ -1,0 +1,31 @@
+# Sauna Designer
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/sauna-designer
+
+Sauna Designer: an interactive experience built with Gemini 4 Argon, shown in a 51-second recording shared on X.
+
+| | |
+|---|---|
+| Model | [Gemini 4 Argon](../README.md) |
+| Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
+| Author | [@VoltaWagen](https://x.com/VoltaWagen) |
+| Original post | 9.1k views · 66 likes · 0 reposts · 6 replies (as of 2026-12-07) |
+
+## Prompt
+
+```text
+Tee ohjelma millä voi suunnitella mobiilisti saunan lauteet ja kiuakaan, saunaa pitää pystyä pyörittää 3d:nä
+```
+
+## Output
+
+[![Sauna Designer](https://files.evalcases.com/cases/sauna-designer/cover-69a6d52e6cda.webp)](https://www.evalcases.com/cases/sauna-designer)
+
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/sauna-designer)
+
+**Note:** Via @VoltaWagen on X.
+
+---
+[Original post](https://x.com/VoltaWagen/status/2110100441992478737) by @VoltaWagen · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/sauna-designer)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._
