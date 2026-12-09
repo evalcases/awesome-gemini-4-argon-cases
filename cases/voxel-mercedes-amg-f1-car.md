@@ -1,6 +1,6 @@
 # Voxel Mercedes AMG F1 Car
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car
 
 Voxel Mercedes AMG F1 Car: a 3D scene built with Gemini 4 Argon, shown in a 23-second recording shared on X.
 
@@ -22,11 +22,11 @@ voxel art of mercedes amg f1 car
 
 [![Voxel Mercedes AMG F1 Car](https://files.evalcases.com/cases/voxel-mercedes-amg-f1-car/cover-5418b06a7c22.webp)](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
 
 **Note:** Via @HarshithLucky3 on X.
 
 ---
-[Original post](https://x.com/HarshithLucky3/status/2110048102321365205) by @HarshithLucky3 · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
+[Original post](https://x.com/HarshithLucky3/status/2110048102321365205) by @HarshithLucky3 · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

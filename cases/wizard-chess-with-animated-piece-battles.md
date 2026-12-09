@@ -1,6 +1,6 @@
 # Wizard Chess with Animated Piece Battles
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles
 
 Wizard Chess with Animated Piece Battles: a game built with Gemini 4 Argon, shown in a 59-second recording shared on X.
 
@@ -15,11 +15,11 @@ Wizard Chess with Animated Piece Battles: a game built with Gemini 4 Argon, show
 
 [![Wizard Chess with Animated Piece Battles](../assets/wizard-chess-with-animated-piece-battles.jpg)](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
 
 **Note:** Via @demishassabis on X.
 
 ---
-[Original post](https://x.com/demishassabis/status/2110041008100843835) by @demishassabis · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
+[Original post](https://x.com/demishassabis/status/2110041008100843835) by @demishassabis · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/wizard-chess-with-animated-piece-battles)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

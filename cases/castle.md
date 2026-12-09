@@ -1,6 +1,6 @@
 # Castle
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/castle
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/castle
 
 Castle: a 3D scene built with Gemini 4 Argon, shown in a 35-second recording shared on X.
 
@@ -13,13 +13,13 @@ Castle: a 3D scene built with Gemini 4 Argon, shown in a 35-second recording sha
 
 ## Output
 
-[![Castle — watch on VibeBench](https://files.evalcases.com/cases/castle/x-image-f9e18eb82a52.jpg)](https://www.evalcases.com/cases/castle)
+[![Castle — watch on EvalCases](https://files.evalcases.com/cases/castle/x-image-f9e18eb82a52.jpg)](https://www.evalcases.com/cases/castle)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/castle)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/castle)
 
 **Note:** Via @doe_naps on X.
 
 ---
-[Original post](https://x.com/doe_naps/status/2110068132836692354) by @doe_naps · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/castle)
+[Original post](https://x.com/doe_naps/status/2110068132836692354) by @doe_naps · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/castle)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

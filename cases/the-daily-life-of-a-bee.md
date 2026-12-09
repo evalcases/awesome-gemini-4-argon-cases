@@ -1,6 +1,6 @@
 # The Daily Life of a Bee
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/the-daily-life-of-a-bee
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/the-daily-life-of-a-bee
 
 The Daily Life of a Bee: a code-generated animation built with Gemini 4 Argon, shown in a 64-second recording shared on X.
 
@@ -13,13 +13,13 @@ The Daily Life of a Bee: a code-generated animation built with Gemini 4 Argon, s
 
 ## Output
 
-[![The Daily Life of a Bee](../assets/the-daily-life-of-a-bee.jpg)](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
+[![The Daily Life of a Bee — watch on EvalCases](../assets/the-daily-life-of-a-bee.jpg)](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
 
 **Note:** Via @thtbee_ on X.
 
 ---
-[Original post](https://x.com/thtbee_/status/2110044715618116000) by @thtbee_ · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
+[Original post](https://x.com/thtbee_/status/2110044715618116000) by @thtbee_ · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/the-daily-life-of-a-bee)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

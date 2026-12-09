@@ -1,6 +1,6 @@
 # Station in Blender
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/station-in-blender
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/station-in-blender
 
 Station in Blender: a 3D scene built with Gemini 4 Argon, shown in a 22-second recording shared on X.
 
@@ -14,13 +14,13 @@ Station in Blender: a 3D scene built with Gemini 4 Argon, shown in a 22-second r
 
 ## Output
 
-[![Station in Blender — watch on VibeBench](https://files.evalcases.com/cases/station-in-blender/x-image-e9ef6698ba99.jpg)](https://www.evalcases.com/cases/station-in-blender)
+[![Station in Blender — watch on EvalCases](https://files.evalcases.com/cases/station-in-blender/x-image-e9ef6698ba99.jpg)](https://www.evalcases.com/cases/station-in-blender)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/station-in-blender)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/station-in-blender)
 
 **Note:** Via @yachimat_manga on X.
 
 ---
-[Original post](https://x.com/yachimat_manga/status/2110120804650459493) by @yachimat_manga · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/station-in-blender)
+[Original post](https://x.com/yachimat_manga/status/2110120804650459493) by @yachimat_manga · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/station-in-blender)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Illustration to SVG
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/illustration-to-svg
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/illustration-to-svg
 
 Illustration to SVG: a code-generated animation built with Gemini 4 Argon, shown in an 11-second recording shared on X.
 
@@ -14,13 +14,13 @@ Illustration to SVG: a code-generated animation built with Gemini 4 Argon, shown
 
 ## Output
 
-[![Illustration to SVG — watch on VibeBench](https://files.evalcases.com/cases/illustration-to-svg/x-image-95597911e9c4.jpg)](https://www.evalcases.com/cases/illustration-to-svg)
+[![Illustration to SVG — watch on EvalCases](https://files.evalcases.com/cases/illustration-to-svg/x-image-95597911e9c4.jpg)](https://www.evalcases.com/cases/illustration-to-svg)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/illustration-to-svg)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/illustration-to-svg)
 
 **Note:** Via @jammaru_lab on X.
 
 ---
-[Original post](https://x.com/jammaru_lab/status/2110091334707286214) by @jammaru_lab · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/illustration-to-svg)
+[Original post](https://x.com/jammaru_lab/status/2110091334707286214) by @jammaru_lab · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/illustration-to-svg)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

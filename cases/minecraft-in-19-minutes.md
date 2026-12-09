@@ -1,6 +1,6 @@
 # Minecraft in 19 Minutes
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minecraft-in-19-minutes
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minecraft-in-19-minutes
 
 Minecraft in 19 Minutes: a game built with Gemini 4 Argon, shown in a 67-second recording shared on X.
 
@@ -14,13 +14,13 @@ Minecraft in 19 Minutes: a game built with Gemini 4 Argon, shown in a 67-second 
 
 ## Output
 
-[![Minecraft in 19 Minutes — watch on VibeBench](https://files.evalcases.com/cases/minecraft-in-19-minutes/x-image-8822065fdefc.jpg)](https://www.evalcases.com/cases/minecraft-in-19-minutes)
+[![Minecraft in 19 Minutes — watch on EvalCases](https://files.evalcases.com/cases/minecraft-in-19-minutes/x-image-8822065fdefc.jpg)](https://www.evalcases.com/cases/minecraft-in-19-minutes)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minecraft-in-19-minutes)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minecraft-in-19-minutes)
 
 **Note:** Via @notjazii on X.
 
 ---
-[Original post](https://x.com/notjazii/status/2110059198230970782) by @notjazii · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/minecraft-in-19-minutes)
+[Original post](https://x.com/notjazii/status/2110059198230970782) by @notjazii · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/minecraft-in-19-minutes)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

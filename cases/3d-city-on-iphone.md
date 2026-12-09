@@ -1,6 +1,6 @@
 # 3D City on IPhone
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/3d-city-on-iphone
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/3d-city-on-iphone
 
 3D City on IPhone: a 3D scene built with Gemini 4 Argon, shown in a 7-second recording shared on X.
 
@@ -13,13 +13,13 @@
 
 ## Output
 
-[![3D City on IPhone — watch on VibeBench](https://files.evalcases.com/cases/3d-city-on-iphone/x-image-094454f48500.jpg)](https://www.evalcases.com/cases/3d-city-on-iphone)
+[![3D City on IPhone — watch on EvalCases](https://files.evalcases.com/cases/3d-city-on-iphone/x-image-094454f48500.jpg)](https://www.evalcases.com/cases/3d-city-on-iphone)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/3d-city-on-iphone)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/3d-city-on-iphone)
 
 **Note:** Via @birdabo on X.
 
 ---
-[Original post](https://x.com/birdabo/status/2110053371071832448) by @birdabo · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/3d-city-on-iphone)
+[Original post](https://x.com/birdabo/status/2110053371071832448) by @birdabo · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/3d-city-on-iphone)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

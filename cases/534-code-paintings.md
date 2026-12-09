@@ -1,6 +1,6 @@
 # 534 Code Paintings
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/534-code-paintings
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/534-code-paintings
 
 534 Code Paintings: a code-generated animation built with Gemini 4 Argon, shown in a 31-second recording shared on X.
 
@@ -13,13 +13,13 @@
 
 ## Output
 
-[![534 Code Paintings — watch on VibeBench](https://files.evalcases.com/cases/534-code-paintings/x-image-aa45ec68c7bd.jpg)](https://www.evalcases.com/cases/534-code-paintings)
+[![534 Code Paintings — watch on EvalCases](https://files.evalcases.com/cases/534-code-paintings/x-image-aa45ec68c7bd.jpg)](https://www.evalcases.com/cases/534-code-paintings)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/534-code-paintings)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/534-code-paintings)
 
 **Note:** Via @kickingkeys on X.
 
 ---
-[Original post](https://x.com/kickingkeys/status/2110037855452180633) by @kickingkeys · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/534-code-paintings)
+[Original post](https://x.com/kickingkeys/status/2110037855452180633) by @kickingkeys · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/534-code-paintings)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

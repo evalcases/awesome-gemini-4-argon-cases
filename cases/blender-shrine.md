@@ -1,6 +1,6 @@
 # Blender Shrine
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/blender-shrine
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/blender-shrine
 
 Blender Shrine: a 3D scene built with Gemini 4 Argon, shown in a 7-second recording shared on X.
 
@@ -27,13 +27,13 @@ Blender 5.xで実行できるPythonスクリプトを作成してください。
 
 ## Output
 
-[![Blender Shrine — watch on VibeBench](https://files.evalcases.com/cases/blender-shrine/x-image-ee138e554d49.jpg)](https://www.evalcases.com/cases/blender-shrine)
+[![Blender Shrine — watch on EvalCases](https://files.evalcases.com/cases/blender-shrine/x-image-ee138e554d49.jpg)](https://www.evalcases.com/cases/blender-shrine)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-shrine)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-shrine)
 
 **Note:** Via @npaka123 on X.
 
 ---
-[Original post](https://x.com/npaka123/status/2110115515331129364) by @npaka123 · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/blender-shrine)
+[Original post](https://x.com/npaka123/status/2110115515331129364) by @npaka123 · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/blender-shrine)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

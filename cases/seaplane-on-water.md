@@ -1,6 +1,6 @@
 # Seaplane on Water
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/seaplane-on-water
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/seaplane-on-water
 
 Seaplane on Water: a 3D scene built with Gemini 4 Argon, shown in a 67-second recording shared on X.
 
@@ -15,11 +15,11 @@ Seaplane on Water: a 3D scene built with Gemini 4 Argon, shown in a 67-second re
 
 [![Seaplane on Water](https://files.evalcases.com/cases/seaplane-on-water/cover-ca3e2bcfe274.webp)](https://www.evalcases.com/cases/seaplane-on-water)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/seaplane-on-water)
+▶ [See the result on EvalCases](https://www.evalcases.com/cases/seaplane-on-water)
 
 **Note:** Via @LuminaBench on X.
 
 ---
-[Original post](https://x.com/LuminaBench/status/2110097921014378606) by @LuminaBench · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/seaplane-on-water)
+[Original post](https://x.com/LuminaBench/status/2110097921014378606) by @LuminaBench · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/seaplane-on-water)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

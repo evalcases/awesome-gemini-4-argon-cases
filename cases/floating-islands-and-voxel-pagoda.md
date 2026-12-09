@@ -1,6 +1,6 @@
 # Floating Islands and Voxel Pagoda
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda
 
 Floating Islands and Voxel Pagoda: a 3D scene built with Gemini 4 Argon, shown in a 44-second recording shared on X.
 
@@ -14,13 +14,13 @@ Floating Islands and Voxel Pagoda: a 3D scene built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Floating Islands and Voxel Pagoda — watch on VibeBench](https://files.evalcases.com/cases/floating-islands-and-voxel-pagoda/x-image-f18af5ad5320.jpg)](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
+[![Floating Islands and Voxel Pagoda — watch on EvalCases](https://files.evalcases.com/cases/floating-islands-and-voxel-pagoda/x-image-f18af5ad5320.jpg)](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
 
 **Note:** Via @thtbee_ on X.
 
 ---
-[Original post](https://x.com/thtbee_/status/2110228353462526112) by @thtbee_ · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
+[Original post](https://x.com/thtbee_/status/2110228353462526112) by @thtbee_ · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

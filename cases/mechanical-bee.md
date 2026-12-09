@@ -1,6 +1,6 @@
 # Mechanical Bee
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/mechanical-bee
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/mechanical-bee
 
 Mechanical Bee: a 3D scene built with Gemini 4 Argon, shown in a 39-second recording shared on X.
 
@@ -13,13 +13,13 @@ Mechanical Bee: a 3D scene built with Gemini 4 Argon, shown in a 39-second recor
 
 ## Output
 
-[![Mechanical Bee — watch on VibeBench](https://files.evalcases.com/cases/mechanical-bee/x-image-c0ba6442deaf.jpg)](https://www.evalcases.com/cases/mechanical-bee)
+[![Mechanical Bee — watch on EvalCases](https://files.evalcases.com/cases/mechanical-bee/x-image-c0ba6442deaf.jpg)](https://www.evalcases.com/cases/mechanical-bee)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mechanical-bee)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/mechanical-bee)
 
 **Note:** Via @NovaXCode on X.
 
 ---
-[Original post](https://x.com/NovaXCode/status/2110223641111888338) by @NovaXCode · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/mechanical-bee)
+[Original post](https://x.com/NovaXCode/status/2110223641111888338) by @NovaXCode · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/mechanical-bee)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Motion Graphics and Code-Generated BGM
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm
 
 Motion Graphics and Code-Generated BGM: a code-generated animation built with Gemini 4 Argon, shown in a 20-second recording shared on X.
 
@@ -13,13 +13,13 @@ Motion Graphics and Code-Generated BGM: a code-generated animation built with Ge
 
 ## Output
 
-[![Motion Graphics and Code-Generated BGM — watch on VibeBench](https://files.evalcases.com/cases/motion-graphics-and-code-generated-bgm/x-image-b85995a0ce3d.jpg)](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
+[![Motion Graphics and Code-Generated BGM — watch on EvalCases](https://files.evalcases.com/cases/motion-graphics-and-code-generated-bgm/x-image-b85995a0ce3d.jpg)](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
 
 **Note:** Via @Dontgiveup_26 on X.
 
 ---
-[Original post](https://x.com/Dontgiveup_26/status/2110047768085762080) by @Dontgiveup_26 · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
+[Original post](https://x.com/Dontgiveup_26/status/2110047768085762080) by @Dontgiveup_26 · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

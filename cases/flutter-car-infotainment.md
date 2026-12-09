@@ -1,6 +1,6 @@
 # Flutter Car Infotainment
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/flutter-car-infotainment
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/flutter-car-infotainment
 
 Flutter Car Infotainment: an interactive experience built with Gemini 4 Argon, shown in a 67-second recording shared on X.
 
@@ -13,13 +13,13 @@ Flutter Car Infotainment: an interactive experience built with Gemini 4 Argon, s
 
 ## Output
 
-[![Flutter Car Infotainment — watch on VibeBench](https://files.evalcases.com/cases/flutter-car-infotainment/x-image-9c9a43b7b41b.jpg)](https://www.evalcases.com/cases/flutter-car-infotainment)
+[![Flutter Car Infotainment — watch on EvalCases](https://files.evalcases.com/cases/flutter-car-infotainment/x-image-9c9a43b7b41b.jpg)](https://www.evalcases.com/cases/flutter-car-infotainment)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/flutter-car-infotainment)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/flutter-car-infotainment)
 
 **Note:** Via @algebrandon on X.
 
 ---
-[Original post](https://x.com/algebrandon/status/2110100567515398534) by @algebrandon · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/flutter-car-infotainment)
+[Original post](https://x.com/algebrandon/status/2110100567515398534) by @algebrandon · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/flutter-car-infotainment)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

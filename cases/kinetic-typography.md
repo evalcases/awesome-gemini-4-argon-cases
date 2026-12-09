@@ -1,6 +1,6 @@
 # Kinetic Typography
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/kinetic-typography
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/kinetic-typography
 
 Kinetic Typography: a code-generated animation built with Gemini 4 Argon, shown in a 21-second recording shared on X.
 
@@ -13,13 +13,13 @@ Kinetic Typography: a code-generated animation built with Gemini 4 Argon, shown 
 
 ## Output
 
-[![Kinetic Typography — watch on VibeBench](https://files.evalcases.com/cases/kinetic-typography/x-image-12bc8d09f768.jpg)](https://www.evalcases.com/cases/kinetic-typography)
+[![Kinetic Typography — watch on EvalCases](https://files.evalcases.com/cases/kinetic-typography/x-image-12bc8d09f768.jpg)](https://www.evalcases.com/cases/kinetic-typography)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/kinetic-typography)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/kinetic-typography)
 
 **Note:** Via @sundarpichai on X.
 
 ---
-[Original post](https://x.com/sundarpichai/status/2110059842664825132) by @sundarpichai · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/kinetic-typography)
+[Original post](https://x.com/sundarpichai/status/2110059842664825132) by @sundarpichai · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/kinetic-typography)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

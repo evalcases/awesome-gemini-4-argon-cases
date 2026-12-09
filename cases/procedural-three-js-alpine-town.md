@@ -1,6 +1,6 @@
 # Procedural Three.js Alpine Town
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/procedural-three-js-alpine-town
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/procedural-three-js-alpine-town
 
 Procedural Three.js Alpine Town: a 3D scene built with Gemini 4 Argon, shown in a 27-second recording shared on X.
 
@@ -14,13 +14,13 @@ Procedural Three.js Alpine Town: a 3D scene built with Gemini 4 Argon, shown in 
 
 ## Output
 
-[![Procedural Three.js Alpine Town — watch on VibeBench](https://files.evalcases.com/cases/procedural-three-js-alpine-town/x-image-be222d582e7b.jpg)](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
+[![Procedural Three.js Alpine Town — watch on EvalCases](https://files.evalcases.com/cases/procedural-three-js-alpine-town/x-image-be222d582e7b.jpg)](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
 
 **Note:** Via @LexnLin on X.
 
 ---
-[Original post](https://x.com/LexnLin/status/2110037856588845536) by @LexnLin · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
+[Original post](https://x.com/LexnLin/status/2110037856588845536) by @LexnLin · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Argon Motion Tennis
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/argon-motion-tennis
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/argon-motion-tennis
 
 Argon Motion Tennis: a game built with Gemini 4 Argon, shown in an 84-second recording shared on X.
 
@@ -13,13 +13,13 @@ Argon Motion Tennis: a game built with Gemini 4 Argon, shown in an 84-second rec
 
 ## Output
 
-[![Argon Motion Tennis — watch on VibeBench](https://files.evalcases.com/cases/argon-motion-tennis/x-image-abf690fe4ead.jpg)](https://www.evalcases.com/cases/argon-motion-tennis)
+[![Argon Motion Tennis — watch on EvalCases](https://files.evalcases.com/cases/argon-motion-tennis/x-image-abf690fe4ead.jpg)](https://www.evalcases.com/cases/argon-motion-tennis)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/argon-motion-tennis)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/argon-motion-tennis)
 
 **Note:** Via @ammaar on X.
 
 ---
-[Original post](https://x.com/ammaar/status/2110057926799073462) by @ammaar · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/argon-motion-tennis)
+[Original post](https://x.com/ammaar/status/2110057926799073462) by @ammaar · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/argon-motion-tennis)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

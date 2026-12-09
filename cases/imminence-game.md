@@ -1,6 +1,6 @@
 # Imminence Game
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/imminence-game
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/imminence-game
 
 Imminence Game: a game built with Gemini 4 Argon, shown in a 25-second recording shared on X.
 
@@ -19,13 +19,13 @@ A game about Imminence. Something very big, very strange is happening. A suburb 
 
 ## Output
 
-[![Imminence Game — watch on VibeBench](https://files.evalcases.com/cases/imminence-game/x-image-5955c0a12739.jpg)](https://www.evalcases.com/cases/imminence-game)
+[![Imminence Game — watch on EvalCases](https://files.evalcases.com/cases/imminence-game/x-image-5955c0a12739.jpg)](https://www.evalcases.com/cases/imminence-game)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/imminence-game)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/imminence-game)
 
 **Note:** Via @emollick on X.
 
 ---
-[Original post](https://x.com/emollick/status/2110179213487534366) by @emollick · added to VibeBench on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/imminence-game)
+[Original post](https://x.com/emollick/status/2110179213487534366) by @emollick · added to EvalCases on 2026-10-14 · [View on evalcases.com](https://www.evalcases.com/cases/imminence-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

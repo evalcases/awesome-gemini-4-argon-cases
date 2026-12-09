@@ -1,6 +1,6 @@
 # Bicycle Animation Across Three Models
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-bicycle-animation-three-models
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-bicycle-animation-three-models
 
 A bicycle animation compared side by side across Gemini 4 Carbon, Gemini 4 Argon and GPT-6 Astra.
 
@@ -13,9 +13,9 @@ A bicycle animation compared side by side across Gemini 4 Carbon, Gemini 4 Argon
 
 ## Side-by-side output
 
-[![Bicycle Animation Across Three Models — watch on VibeBench](https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-poster-7057bb89bc37.jpg)](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
+[![Bicycle Animation Across Three Models — watch on EvalCases](https://files.evalcases.com/cases/carbon-bicycle-animation-three-models/video-1-poster-7057bb89bc37.jpg)](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
 
 ## What the author said
 
@@ -25,6 +25,6 @@ A bicycle animation compared side by side across Gemini 4 Carbon, Gemini 4 Argon
 > >GPT-6 Astra is starting to look outdated.
 
 ---
-[Original post](https://x.com/AI_Screening/status/2112916947923087364) by @AI_Screening · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
+[Original post](https://x.com/AI_Screening/status/2112916947923087364) by @AI_Screening · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-bicycle-animation-three-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._

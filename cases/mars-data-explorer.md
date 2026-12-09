@@ -1,6 +1,6 @@
 # Mars Data Explorer
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/mars-data-explorer
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/mars-data-explorer
 
 Mars Data Explorer: an interactive experience built with Gemini 4 Argon, shown in a 67-second recording shared on X.
 
@@ -13,13 +13,13 @@ Mars Data Explorer: an interactive experience built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Mars Data Explorer — watch on VibeBench](https://files.evalcases.com/cases/mars-data-explorer/x-image-315a9185f21f.jpg)](https://www.evalcases.com/cases/mars-data-explorer)
+[![Mars Data Explorer — watch on EvalCases](https://files.evalcases.com/cases/mars-data-explorer/x-image-315a9185f21f.jpg)](https://www.evalcases.com/cases/mars-data-explorer)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mars-data-explorer)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/mars-data-explorer)
 
 **Note:** Via @sundarpichai on X.
 
 ---
-[Original post](https://x.com/sundarpichai/status/2110059844187406428) by @sundarpichai · added to VibeBench on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/mars-data-explorer)
+[Original post](https://x.com/sundarpichai/status/2110059844187406428) by @sundarpichai · added to EvalCases on 2026-10-13 · [View on evalcases.com](https://www.evalcases.com/cases/mars-data-explorer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-argon-cases/issues/new)._
