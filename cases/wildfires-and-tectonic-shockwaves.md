@@ -13,9 +13,9 @@ Wildfires and Tectonic Shockwaves: a 3D scene built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Wildfires and Tectonic Shockwaves](https://files.evalcases.com/cases/wildfires-and-tectonic-shockwaves/cover-13271fc8b189.webp)](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
+[![Wildfires and Tectonic Shockwaves — watch on EvalCases](https://files.evalcases.com/cases/wildfires-and-tectonic-shockwaves/x-image-0a79b902ba0e.jpg)](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/wildfires-and-tectonic-shockwaves)
 
 **Note:** Via @maxescu on X.
 

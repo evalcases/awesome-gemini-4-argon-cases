@@ -20,9 +20,9 @@ voxel art of bmw m4 cs car flying in air
 
 ## Output
 
-[![Voxel BMW M4 CS Flying in the Air](https://files.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air/cover-07f29b7c3f1f.webp)](https://www.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air)
+[![Voxel BMW M4 CS Flying in the Air — watch on EvalCases](https://files.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air/x-image-516f32d4c221.jpg)](https://www.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/voxel-bmw-m4-cs-flying-in-the-air)
 
 **Note:** Via @HarshithLucky3 on X.
 

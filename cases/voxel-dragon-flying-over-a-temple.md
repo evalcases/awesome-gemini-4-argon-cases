@@ -20,9 +20,9 @@ voxel art of dragon flying on temple
 
 ## Output
 
-[![Voxel Dragon Flying Over a Temple](https://files.evalcases.com/cases/voxel-dragon-flying-over-a-temple/cover-b4ad7c70413e.webp)](https://www.evalcases.com/cases/voxel-dragon-flying-over-a-temple)
+[![Voxel Dragon Flying Over a Temple — watch on EvalCases](https://files.evalcases.com/cases/voxel-dragon-flying-over-a-temple/x-image-c09ffdc9193b.jpg)](https://www.evalcases.com/cases/voxel-dragon-flying-over-a-temple)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/voxel-dragon-flying-over-a-temple)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/voxel-dragon-flying-over-a-temple)
 
 **Note:** Via @HarshithLucky3 on X.
 

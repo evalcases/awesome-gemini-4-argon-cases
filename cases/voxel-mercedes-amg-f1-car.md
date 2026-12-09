@@ -20,9 +20,9 @@ voxel art of mercedes amg f1 car
 
 ## Output
 
-[![Voxel Mercedes AMG F1 Car](https://files.evalcases.com/cases/voxel-mercedes-amg-f1-car/cover-5418b06a7c22.webp)](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
+[![Voxel Mercedes AMG F1 Car — watch on EvalCases](https://files.evalcases.com/cases/voxel-mercedes-amg-f1-car/x-image-2e993792d6f8.jpg)](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/voxel-mercedes-amg-f1-car)
 
 **Note:** Via @HarshithLucky3 on X.
 
