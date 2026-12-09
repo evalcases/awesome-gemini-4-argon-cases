@@ -13,9 +13,9 @@ Seaplane on Water: a 3D scene built with Gemini 4 Argon, shown in a 67-second re
 
 ## Output
 
-[![Seaplane on Water](https://files.evalcases.com/cases/seaplane-on-water/cover-ca3e2bcfe274.webp)](https://www.evalcases.com/cases/seaplane-on-water)
+[![Seaplane on Water — watch on EvalCases](https://files.evalcases.com/cases/seaplane-on-water/x-image-ac9723058b2e.jpg)](https://www.evalcases.com/cases/seaplane-on-water)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/seaplane-on-water)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seaplane-on-water)
 
 **Note:** Via @LuminaBench on X.
 

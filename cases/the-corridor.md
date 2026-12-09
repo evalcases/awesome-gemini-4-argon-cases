@@ -13,9 +13,9 @@ The Corridor: a game built with Gemini 4 Argon, shown in a 17-second recording s
 
 ## Output
 
-[![The Corridor](https://files.evalcases.com/cases/the-corridor/cover-df0220b31995.webp)](https://www.evalcases.com/cases/the-corridor)
+[![The Corridor — watch on EvalCases](https://files.evalcases.com/cases/the-corridor/x-image-2ad344ee2ec8.jpg)](https://www.evalcases.com/cases/the-corridor)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/the-corridor)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/the-corridor)
 
 **Note:** Via @ammaar on X.
 
