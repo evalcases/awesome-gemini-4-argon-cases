@@ -13,9 +13,9 @@ Grand Theft Argon: a game built with Gemini 4 Argon, shown in a 22-second record
 
 ## Output
 
-[![Grand Theft Argon](https://files.evalcases.com/cases/grand-theft-argon/cover-bc89e1713a5f.webp)](https://www.evalcases.com/cases/grand-theft-argon)
+[![Grand Theft Argon — watch on VibeBench](https://files.evalcases.com/cases/grand-theft-argon/x-image-2cbaa7d380e6.jpg)](https://www.evalcases.com/cases/grand-theft-argon)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/grand-theft-argon)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/grand-theft-argon)
 
 **Note:** Via @ammaar on X.
 

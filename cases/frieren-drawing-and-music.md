@@ -13,9 +13,9 @@ Frieren Drawing and Music: a code-generated animation built with Gemini 4 Argon,
 
 ## Output
 
-[![Frieren Drawing and Music](https://files.evalcases.com/cases/frieren-drawing-and-music/cover-760c5563a8b5.webp)](https://www.evalcases.com/cases/frieren-drawing-and-music)
+[![Frieren Drawing and Music — watch on VibeBench](https://files.evalcases.com/cases/frieren-drawing-and-music/x-image-6514c059a013.jpg)](https://www.evalcases.com/cases/frieren-drawing-and-music)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/frieren-drawing-and-music)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/frieren-drawing-and-music)
 
 **Note:** Via @notjazii on X.
 

@@ -13,9 +13,9 @@ Flutter Car Infotainment: an interactive experience built with Gemini 4 Argon, s
 
 ## Output
 
-[![Flutter Car Infotainment](https://files.evalcases.com/cases/flutter-car-infotainment/cover-f2902a131756.webp)](https://www.evalcases.com/cases/flutter-car-infotainment)
+[![Flutter Car Infotainment — watch on VibeBench](https://files.evalcases.com/cases/flutter-car-infotainment/x-image-9c9a43b7b41b.jpg)](https://www.evalcases.com/cases/flutter-car-infotainment)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/flutter-car-infotainment)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/flutter-car-infotainment)
 
 **Note:** Via @algebrandon on X.
 

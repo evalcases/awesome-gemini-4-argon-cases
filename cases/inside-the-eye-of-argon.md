@@ -13,9 +13,9 @@ Inside the Eye of Argon: a code-generated animation built with Gemini 4 Argon, s
 
 ## Output
 
-[![Inside the Eye of Argon](https://files.evalcases.com/cases/inside-the-eye-of-argon/cover-0f6ba01f0fc6.webp)](https://www.evalcases.com/cases/inside-the-eye-of-argon)
+[![Inside the Eye of Argon — watch on VibeBench](https://files.evalcases.com/cases/inside-the-eye-of-argon/x-image-5ae064d3d7d7.jpg)](https://www.evalcases.com/cases/inside-the-eye-of-argon)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/inside-the-eye-of-argon)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/inside-the-eye-of-argon)
 
 **Note:** Via @chetaslua on X.
 

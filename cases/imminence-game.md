@@ -19,9 +19,9 @@ A game about Imminence. Something very big, very strange is happening. A suburb 
 
 ## Output
 
-[![Imminence Game](https://files.evalcases.com/cases/imminence-game/cover-5da9e7d72530.webp)](https://www.evalcases.com/cases/imminence-game)
+[![Imminence Game — watch on VibeBench](https://files.evalcases.com/cases/imminence-game/x-image-5955c0a12739.jpg)](https://www.evalcases.com/cases/imminence-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/imminence-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/imminence-game)
 
 **Note:** Via @emollick on X.
 

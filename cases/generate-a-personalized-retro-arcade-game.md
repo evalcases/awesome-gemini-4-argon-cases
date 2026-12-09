@@ -13,9 +13,9 @@ Generate a Personalized Retro Arcade Game: a game built with Gemini 4 Argon, sho
 
 ## Output
 
-[![Generate a Personalized Retro Arcade Game](https://files.evalcases.com/cases/generate-a-personalized-retro-arcade-game/cover-bb9fdd0eb989.webp)](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
+[![Generate a Personalized Retro Arcade Game — watch on VibeBench](https://files.evalcases.com/cases/generate-a-personalized-retro-arcade-game/x-image-b2c6e1faa6b8.jpg)](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/generate-a-personalized-retro-arcade-game)
 
 **Note:** Via @GoogleAI on X.
 

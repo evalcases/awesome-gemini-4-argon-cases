@@ -43,9 +43,9 @@ UI
 
 ## Output
 
-[![Gummy Bears in Antigravity](https://files.evalcases.com/cases/gummy-bears-in-antigravity/cover-e37580806a93.webp)](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
+[![Gummy Bears in Antigravity — watch on VibeBench](https://files.evalcases.com/cases/gummy-bears-in-antigravity/x-image-d7a22061a635.jpg)](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gummy-bears-in-antigravity)
 
 **Note:** Via @shpotes on X. The creator explicitly says this uses the same prompt as the linked Semichenko gummy-bear test. Prompt credited to Semichenko.
 

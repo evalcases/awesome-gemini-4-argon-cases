@@ -13,9 +13,9 @@ Interactive Map Simulation: an interactive experience built with Gemini 4 Argon,
 
 ## Output
 
-[![Interactive Map Simulation](https://files.evalcases.com/cases/interactive-map-simulation/cover-0f614db33d1d.webp)](https://www.evalcases.com/cases/interactive-map-simulation)
+[![Interactive Map Simulation — watch on VibeBench](https://files.evalcases.com/cases/interactive-map-simulation/x-image-f5919e165061.jpg)](https://www.evalcases.com/cases/interactive-map-simulation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-map-simulation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-map-simulation)
 
 **Note:** Via @paji_a on X.
 

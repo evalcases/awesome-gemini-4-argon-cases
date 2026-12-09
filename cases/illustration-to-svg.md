@@ -14,9 +14,9 @@ Illustration to SVG: a code-generated animation built with Gemini 4 Argon, shown
 
 ## Output
 
-[![Illustration to SVG](https://files.evalcases.com/cases/illustration-to-svg/cover-031d8d789c4a.webp)](https://www.evalcases.com/cases/illustration-to-svg)
+[![Illustration to SVG — watch on VibeBench](https://files.evalcases.com/cases/illustration-to-svg/x-image-95597911e9c4.jpg)](https://www.evalcases.com/cases/illustration-to-svg)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/illustration-to-svg)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/illustration-to-svg)
 
 **Note:** Via @jammaru_lab on X.
 

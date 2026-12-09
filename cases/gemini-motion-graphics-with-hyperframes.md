@@ -13,9 +13,9 @@ Gemini Motion Graphics with HyperFrames: a code-generated animation built with G
 
 ## Output
 
-[![Gemini Motion Graphics with HyperFrames](https://files.evalcases.com/cases/gemini-motion-graphics-with-hyperframes/cover-4c020cdb4d8d.webp)](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
+[![Gemini Motion Graphics with HyperFrames — watch on VibeBench](https://files.evalcases.com/cases/gemini-motion-graphics-with-hyperframes/x-image-bb90dfca9f3c.jpg)](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gemini-motion-graphics-with-hyperframes)
 
 **Note:** Via @athrix_codes on X. Creator-reported workflow: Gemini 4 Argon with HyperFrames.
 

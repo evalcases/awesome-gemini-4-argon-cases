@@ -13,9 +13,9 @@ Image to 3D Cat: an interactive experience built with Gemini 4 Argon, shown in a
 
 ## Output
 
-[![Image to 3D Cat](https://files.evalcases.com/cases/image-to-3d-cat/cover-c69ec56c04fc.webp)](https://www.evalcases.com/cases/image-to-3d-cat)
+[![Image to 3D Cat — watch on VibeBench](https://files.evalcases.com/cases/image-to-3d-cat/x-image-f5d2c53710c7.jpg)](https://www.evalcases.com/cases/image-to-3d-cat)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/image-to-3d-cat)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/image-to-3d-cat)
 
 **Note:** Via @ohhdanqi on X.
 

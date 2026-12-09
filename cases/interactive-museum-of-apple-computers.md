@@ -13,9 +13,9 @@ Interactive Museum of Apple Computers: an interactive experience built with Gemi
 
 ## Output
 
-[![Interactive Museum of Apple Computers](https://files.evalcases.com/cases/interactive-museum-of-apple-computers/cover-6710c6530391.webp)](https://www.evalcases.com/cases/interactive-museum-of-apple-computers)
+[![Interactive Museum of Apple Computers — watch on VibeBench](https://files.evalcases.com/cases/interactive-museum-of-apple-computers/x-image-24fe350285f1.jpg)](https://www.evalcases.com/cases/interactive-museum-of-apple-computers)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-museum-of-apple-computers)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-museum-of-apple-computers)
 
 **Note:** Via @venturetwins on X.
 
