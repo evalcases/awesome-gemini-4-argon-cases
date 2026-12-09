@@ -13,9 +13,9 @@ Video Synthesizer: an interactive experience built with Gemini 4 Argon, shown in
 
 ## Output
 
-[![Video Synthesizer](https://files.evalcases.com/cases/video-synthesizer/cover-3ddc3941c413.webp)](https://www.evalcases.com/cases/video-synthesizer)
+[![Video Synthesizer — watch on EvalCases](https://files.evalcases.com/cases/video-synthesizer/x-image-9717b5c85b1e.jpg)](https://www.evalcases.com/cases/video-synthesizer)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/video-synthesizer)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/video-synthesizer)
 
 **Note:** Via @joshwoodward on X.
 

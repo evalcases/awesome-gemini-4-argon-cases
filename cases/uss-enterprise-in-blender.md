@@ -14,9 +14,9 @@ USS Enterprise in Blender: a 3D scene built with Gemini 4 Argon, shown in a 22-s
 
 ## Output
 
-[![USS Enterprise in Blender](https://files.evalcases.com/cases/uss-enterprise-in-blender/cover-4d8c30e4c827.webp)](https://www.evalcases.com/cases/uss-enterprise-in-blender)
+[![USS Enterprise in Blender — watch on EvalCases](https://files.evalcases.com/cases/uss-enterprise-in-blender/x-image-c49bf0a76d0d.jpg)](https://www.evalcases.com/cases/uss-enterprise-in-blender)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/uss-enterprise-in-blender)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/uss-enterprise-in-blender)
 
 **Note:** Via @DeryaTR_ on X.
 
