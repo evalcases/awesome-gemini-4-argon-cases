@@ -13,9 +13,9 @@ San Francisco in 3D: a 3D scene built with Gemini 4 Argon, shown in a 21-second 
 
 ## Output
 
-[![San Francisco in 3D](https://files.evalcases.com/cases/san-francisco-in-3d/cover-5c935b1b7226.webp)](https://www.evalcases.com/cases/san-francisco-in-3d)
+[![San Francisco in 3D — watch on VibeBench](https://files.evalcases.com/cases/san-francisco-in-3d/x-image-ad0465d4dc19.jpg)](https://www.evalcases.com/cases/san-francisco-in-3d)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/san-francisco-in-3d)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/san-francisco-in-3d)
 
 **Note:** Via @athrix_codes on X.
 

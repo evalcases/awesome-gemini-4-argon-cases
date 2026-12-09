@@ -13,9 +13,9 @@ Peacock Riding a Bicycle: a code-generated animation built with Gemini 4 Argon, 
 
 ## Output
 
-[![Peacock Riding a Bicycle](https://files.evalcases.com/cases/peacock-riding-a-bicycle/cover-9e9927e9798f.webp)](https://www.evalcases.com/cases/peacock-riding-a-bicycle)
+[![Peacock Riding a Bicycle — watch on VibeBench](https://files.evalcases.com/cases/peacock-riding-a-bicycle/x-image-e3febee55def.jpg)](https://www.evalcases.com/cases/peacock-riding-a-bicycle)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/peacock-riding-a-bicycle)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/peacock-riding-a-bicycle)
 
 **Note:** Via @SahilPanhotra on X.
 

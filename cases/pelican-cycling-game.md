@@ -19,9 +19,9 @@ Pelican Cycling Game: a game built with Gemini 4 Argon, shown in a 24-second rec
 
 ## Output
 
-[![Pelican Cycling Game](https://files.evalcases.com/cases/pelican-cycling-game/cover-b1ee6517091a.webp)](https://www.evalcases.com/cases/pelican-cycling-game)
+[![Pelican Cycling Game — watch on VibeBench](https://files.evalcases.com/cases/pelican-cycling-game/x-image-4d18d4128dab.jpg)](https://www.evalcases.com/cases/pelican-cycling-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pelican-cycling-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-cycling-game)
 
 **Note:** Via @chasen_liao on X.
 

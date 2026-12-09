@@ -21,9 +21,9 @@ Pelican and Zebra SVG: a code-generated animation built with Gemini 4 Argon, sho
 
 ## Output
 
-[![Pelican and Zebra SVG](https://files.evalcases.com/cases/pelican-and-zebra-svg/cover-7c5b0cc4faa7.webp)](https://www.evalcases.com/cases/pelican-and-zebra-svg)
+[![Pelican and Zebra SVG — watch on VibeBench](https://files.evalcases.com/cases/pelican-and-zebra-svg/x-image-3691979b47aa.jpg)](https://www.evalcases.com/cases/pelican-and-zebra-svg)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pelican-and-zebra-svg)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-and-zebra-svg)
 
 **Note:** Via @xueyu1125 on X.
 

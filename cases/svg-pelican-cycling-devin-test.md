@@ -20,9 +20,9 @@ SVG Pelican Cycling — Devin Test: a code-generated animation built with Gemini
 
 ## Output
 
-[![SVG Pelican Cycling — Devin Test](https://files.evalcases.com/cases/svg-pelican-cycling-devin-test/cover-4d89154a3b2f.webp)](https://www.evalcases.com/cases/svg-pelican-cycling-devin-test)
+[![SVG Pelican Cycling — Devin Test — watch on VibeBench](https://files.evalcases.com/cases/svg-pelican-cycling-devin-test/x-image-16326d05364d.jpg)](https://www.evalcases.com/cases/svg-pelican-cycling-devin-test)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/svg-pelican-cycling-devin-test)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/svg-pelican-cycling-devin-test)
 
 **Note:** Via @LiuweijiaVip on X.
 

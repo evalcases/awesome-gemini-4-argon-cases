@@ -13,9 +13,9 @@ Robot Arms Solving a Rubik's Cube: a 3D scene built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Robot Arms Solving a Rubik's Cube](https://files.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube/cover-8f7de4311aeb.webp)](https://www.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube)
+[![Robot Arms Solving a Rubik's Cube — watch on VibeBench](https://files.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube/x-image-6282744b33ff.jpg)](https://www.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/robot-arms-solving-a-rubik-s-cube)
 
 **Note:** Via @ai_for_success on X.
 

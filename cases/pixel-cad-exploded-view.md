@@ -14,9 +14,9 @@ Pixel CAD Exploded View: a 3D scene built with Gemini 4 Argon, shown in a 19-sec
 
 ## Output
 
-[![Pixel CAD Exploded View](https://files.evalcases.com/cases/pixel-cad-exploded-view/cover-fa0bca315227.webp)](https://www.evalcases.com/cases/pixel-cad-exploded-view)
+[![Pixel CAD Exploded View — watch on VibeBench](https://files.evalcases.com/cases/pixel-cad-exploded-view/x-image-cae26879ba45.jpg)](https://www.evalcases.com/cases/pixel-cad-exploded-view)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/pixel-cad-exploded-view)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pixel-cad-exploded-view)
 
 **Note:** Via @sundarpichai on X.
 

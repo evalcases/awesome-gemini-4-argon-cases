@@ -13,9 +13,9 @@ Tendon Robot Hand: a 3D scene built with Gemini 4 Argon, shown in a 90-second re
 
 ## Output
 
-[![Tendon Robot Hand](https://files.evalcases.com/cases/tendon-robot-hand/cover-6a54020ac17c.webp)](https://www.evalcases.com/cases/tendon-robot-hand)
+[![Tendon Robot Hand — watch on VibeBench](https://files.evalcases.com/cases/tendon-robot-hand/x-image-c88723e98b51.jpg)](https://www.evalcases.com/cases/tendon-robot-hand)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/tendon-robot-hand)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/tendon-robot-hand)
 
 **Note:** Via @HarshithLucky3 on X.
 

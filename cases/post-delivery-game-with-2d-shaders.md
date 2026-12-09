@@ -14,9 +14,9 @@ Post Delivery Game with 2D Shaders: a game built with Gemini 4 Argon, shown in a
 
 ## Output
 
-[![Post Delivery Game with 2D Shaders](https://files.evalcases.com/cases/post-delivery-game-with-2d-shaders/cover-2c90d48bd1ff.webp)](https://www.evalcases.com/cases/post-delivery-game-with-2d-shaders)
+[![Post Delivery Game with 2D Shaders — watch on VibeBench](https://files.evalcases.com/cases/post-delivery-game-with-2d-shaders/x-image-11d17b507922.jpg)](https://www.evalcases.com/cases/post-delivery-game-with-2d-shaders)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/post-delivery-game-with-2d-shaders)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/post-delivery-game-with-2d-shaders)
 
 **Note:** Via @jerrod_lew on X.
 

@@ -14,9 +14,9 @@ Station in Blender: a 3D scene built with Gemini 4 Argon, shown in a 22-second r
 
 ## Output
 
-[![Station in Blender](https://files.evalcases.com/cases/station-in-blender/cover-e3561119712e.webp)](https://www.evalcases.com/cases/station-in-blender)
+[![Station in Blender — watch on VibeBench](https://files.evalcases.com/cases/station-in-blender/x-image-e9ef6698ba99.jpg)](https://www.evalcases.com/cases/station-in-blender)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/station-in-blender)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/station-in-blender)
 
 **Note:** Via @yachimat_manga on X.
 

@@ -13,9 +13,9 @@ Rickroll: a code-generated animation built with Gemini 4 Argon, shown in a 30-se
 
 ## Output
 
-[![Rickroll](https://files.evalcases.com/cases/rickroll/cover-911fb3efa1e6.webp)](https://www.evalcases.com/cases/rickroll)
+[![Rickroll — watch on VibeBench](https://files.evalcases.com/cases/rickroll/x-image-de31892fec91.jpg)](https://www.evalcases.com/cases/rickroll)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/rickroll)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/rickroll)
 
 **Note:** Via @Stefan_3D_AI on X.
 

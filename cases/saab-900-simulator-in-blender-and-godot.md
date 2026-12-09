@@ -14,9 +14,9 @@ Saab 900 Simulator in Blender and Godot: a game built with Gemini 4 Argon, shown
 
 ## Output
 
-[![Saab 900 Simulator in Blender and Godot](https://files.evalcases.com/cases/saab-900-simulator-in-blender-and-godot/cover-88af328c8baf.webp)](https://www.evalcases.com/cases/saab-900-simulator-in-blender-and-godot)
+[![Saab 900 Simulator in Blender and Godot — watch on VibeBench](https://files.evalcases.com/cases/saab-900-simulator-in-blender-and-godot/x-image-dd2bb7ae808c.jpg)](https://www.evalcases.com/cases/saab-900-simulator-in-blender-and-godot)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/saab-900-simulator-in-blender-and-godot)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/saab-900-simulator-in-blender-and-godot)
 
 **Note:** Via @bijanbowen on X.
 

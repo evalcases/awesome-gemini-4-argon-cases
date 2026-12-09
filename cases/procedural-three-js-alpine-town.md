@@ -14,9 +14,9 @@ Procedural Three.js Alpine Town: a 3D scene built with Gemini 4 Argon, shown in 
 
 ## Output
 
-[![Procedural Three.js Alpine Town](https://files.evalcases.com/cases/procedural-three-js-alpine-town/cover-39885c55df88.webp)](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
+[![Procedural Three.js Alpine Town — watch on VibeBench](https://files.evalcases.com/cases/procedural-three-js-alpine-town/x-image-be222d582e7b.jpg)](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/procedural-three-js-alpine-town)
 
 **Note:** Via @LexnLin on X.
 

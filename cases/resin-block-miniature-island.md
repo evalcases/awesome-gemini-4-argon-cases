@@ -32,9 +32,9 @@ Resin Block Miniature Island: a 3D scene built with Gemini 4 Argon, shown in a 6
 
 ## Output
 
-[![Resin Block Miniature Island](https://files.evalcases.com/cases/resin-block-miniature-island/cover-c1e484bdebc6.webp)](https://www.evalcases.com/cases/resin-block-miniature-island)
+[![Resin Block Miniature Island — watch on VibeBench](https://files.evalcases.com/cases/resin-block-miniature-island/x-image-ad89a95a489d.jpg)](https://www.evalcases.com/cases/resin-block-miniature-island)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/resin-block-miniature-island)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/resin-block-miniature-island)
 
 **Note:** Via @Adidotdev on X. The referenced prompt predates the cutoff; this Argon video post was published after it.
 

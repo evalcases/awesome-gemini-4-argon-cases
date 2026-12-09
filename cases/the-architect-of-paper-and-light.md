@@ -13,9 +13,9 @@ The Architect of Paper and Light: a code-generated animation built with Gemini 4
 
 ## Output
 
-[![The Architect of Paper and Light](https://files.evalcases.com/cases/the-architect-of-paper-and-light/cover-5007b019c9b6.webp)](https://www.evalcases.com/cases/the-architect-of-paper-and-light)
+[![The Architect of Paper and Light — watch on VibeBench](https://files.evalcases.com/cases/the-architect-of-paper-and-light/x-image-80c22f42272d.jpg)](https://www.evalcases.com/cases/the-architect-of-paper-and-light)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/the-architect-of-paper-and-light)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/the-architect-of-paper-and-light)
 
 **Note:** Via @LexnLin on X.
 

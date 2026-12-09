@@ -19,9 +19,9 @@ Tee ohjelma millä voi suunnitella mobiilisti saunan lauteet ja kiuakaan, saunaa
 
 ## Output
 
-[![Sauna Designer](https://files.evalcases.com/cases/sauna-designer/cover-69a6d52e6cda.webp)](https://www.evalcases.com/cases/sauna-designer)
+[![Sauna Designer — watch on VibeBench](https://files.evalcases.com/cases/sauna-designer/x-image-7518e56e738a.jpg)](https://www.evalcases.com/cases/sauna-designer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/sauna-designer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/sauna-designer)
 
 **Note:** Via @VoltaWagen on X.
 

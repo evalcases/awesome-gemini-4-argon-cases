@@ -13,9 +13,9 @@ Spider-Man Animation Experiment: a code-generated animation built with Gemini 4 
 
 ## Output
 
-[![Spider-Man Animation Experiment](https://files.evalcases.com/cases/spider-man-animation-experiment/cover-5edc9c0d4a87.webp)](https://www.evalcases.com/cases/spider-man-animation-experiment)
+[![Spider-Man Animation Experiment — watch on VibeBench](https://files.evalcases.com/cases/spider-man-animation-experiment/x-image-1929877f03ad.jpg)](https://www.evalcases.com/cases/spider-man-animation-experiment)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/spider-man-animation-experiment)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/spider-man-animation-experiment)
 
 **Note:** Via @Priyannkaaaa on X.
 

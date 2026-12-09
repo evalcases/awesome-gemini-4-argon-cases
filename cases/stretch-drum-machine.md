@@ -13,9 +13,9 @@ Stretch Drum Machine: an interactive experience built with Gemini 4 Argon, shown
 
 ## Output
 
-[![Stretch Drum Machine](https://files.evalcases.com/cases/stretch-drum-machine/cover-52ab3883bf25.webp)](https://www.evalcases.com/cases/stretch-drum-machine)
+[![Stretch Drum Machine — watch on VibeBench](https://files.evalcases.com/cases/stretch-drum-machine/x-image-3d6b112d9ce4.jpg)](https://www.evalcases.com/cases/stretch-drum-machine)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/stretch-drum-machine)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/stretch-drum-machine)
 
 **Note:** Via @kaloyaan on X.
 

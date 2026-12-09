@@ -13,9 +13,9 @@ SNES Donut Shop: an interactive experience built with Gemini 4 Argon, shown in a
 
 ## Output
 
-[![SNES Donut Shop](https://files.evalcases.com/cases/snes-donut-shop/cover-f1faf2c23acb.webp)](https://www.evalcases.com/cases/snes-donut-shop)
+[![SNES Donut Shop — watch on VibeBench](https://files.evalcases.com/cases/snes-donut-shop/x-image-5d9ce9a9a620.jpg)](https://www.evalcases.com/cases/snes-donut-shop)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/snes-donut-shop)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/snes-donut-shop)
 
 **Note:** Via @venturetwins on X.
 

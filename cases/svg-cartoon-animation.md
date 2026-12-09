@@ -14,9 +14,9 @@ SVG Cartoon Animation: a code-generated animation built with Gemini 4 Argon, sho
 
 ## Output
 
-[![SVG Cartoon Animation](https://files.evalcases.com/cases/svg-cartoon-animation/cover-89f3c1dc0fff.webp)](https://www.evalcases.com/cases/svg-cartoon-animation)
+[![SVG Cartoon Animation — watch on VibeBench](https://files.evalcases.com/cases/svg-cartoon-animation/x-image-61f35d5a178e.jpg)](https://www.evalcases.com/cases/svg-cartoon-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/svg-cartoon-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/svg-cartoon-animation)
 
 **Note:** Via @HarshithLucky3 on X.
 
