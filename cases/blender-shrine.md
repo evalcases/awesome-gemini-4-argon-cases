@@ -27,9 +27,9 @@ Blender 5.xで実行できるPythonスクリプトを作成してください。
 
 ## Output
 
-[![Blender Shrine](https://files.evalcases.com/cases/blender-shrine/cover-97d53f51cfec.webp)](https://www.evalcases.com/cases/blender-shrine)
+[![Blender Shrine — watch on VibeBench](https://files.evalcases.com/cases/blender-shrine/x-image-ee138e554d49.jpg)](https://www.evalcases.com/cases/blender-shrine)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-shrine)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-shrine)
 
 **Note:** Via @npaka123 on X.
 

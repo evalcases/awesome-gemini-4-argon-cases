@@ -14,9 +14,9 @@ Black Hole in Python: a code-generated animation built with Gemini 4 Argon, show
 
 ## Output
 
-[![Black Hole in Python](https://files.evalcases.com/cases/black-hole-in-python/cover-aea3129df59b.webp)](https://www.evalcases.com/cases/black-hole-in-python)
+[![Black Hole in Python — watch on VibeBench](https://files.evalcases.com/cases/black-hole-in-python/x-image-3888a036ab78.jpg)](https://www.evalcases.com/cases/black-hole-in-python)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/black-hole-in-python)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/black-hole-in-python)
 
 **Note:** Via @abhinavflac on X.
 

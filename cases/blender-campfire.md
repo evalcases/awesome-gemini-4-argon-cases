@@ -14,9 +14,9 @@ Blender Campfire: a 3D scene built with Gemini 4 Argon, shown in a 5-second reco
 
 ## Output
 
-[![Blender Campfire](https://files.evalcases.com/cases/blender-campfire/cover-a9b13a83756e.webp)](https://www.evalcases.com/cases/blender-campfire)
+[![Blender Campfire — watch on VibeBench](https://files.evalcases.com/cases/blender-campfire/x-image-c737dfa51431.jpg)](https://www.evalcases.com/cases/blender-campfire)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-campfire)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-campfire)
 
 **Note:** Via @ashen_one on X.
 

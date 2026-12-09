@@ -19,9 +19,17 @@ Chibi Game Trailer: a code-generated animation built with Gemini 4 Argon, shown 
 
 ## Output
 
-[![Chibi Game Trailer](https://files.evalcases.com/cases/chibi-game-trailer/cover-64c9bee52396.webp)](https://www.evalcases.com/cases/chibi-game-trailer)
+[![Chibi Game Trailer — watch on VibeBench](https://files.evalcases.com/cases/chibi-game-trailer/x-image-7cee7ce16406.jpg)](https://www.evalcases.com/cases/chibi-game-trailer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/chibi-game-trailer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chibi-game-trailer)
+
+[![Chibi Game Trailer — watch on VibeBench](https://files.evalcases.com/cases/chibi-game-trailer/x-image-7ea14e4d80cf.jpg)](https://www.evalcases.com/cases/chibi-game-trailer)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chibi-game-trailer)
+
+[![Chibi Game Trailer — watch on VibeBench](https://files.evalcases.com/cases/chibi-game-trailer/x-image-8b351f5a408c.jpg)](https://www.evalcases.com/cases/chibi-game-trailer)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chibi-game-trailer)
 
 **Note:** Via @IHayato on X. Only attachment 1, identified by the author as Argon, is included. Astra and Fable attachments are excluded.
 

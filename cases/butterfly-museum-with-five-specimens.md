@@ -13,9 +13,9 @@ Butterfly Museum with Five Specimens: a 3D scene built with Gemini 4 Argon, show
 
 ## Output
 
-[![Butterfly Museum with Five Specimens](https://files.evalcases.com/cases/butterfly-museum-with-five-specimens/cover-86c5eda24a5e.webp)](https://www.evalcases.com/cases/butterfly-museum-with-five-specimens)
+[![Butterfly Museum with Five Specimens — watch on VibeBench](https://files.evalcases.com/cases/butterfly-museum-with-five-specimens/x-image-d9448ac8c069.jpg)](https://www.evalcases.com/cases/butterfly-museum-with-five-specimens)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/butterfly-museum-with-five-specimens)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/butterfly-museum-with-five-specimens)
 
 **Note:** Via @doe_naps on X.
 

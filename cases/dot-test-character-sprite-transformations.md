@@ -13,9 +13,9 @@ Dot Test — Character Sprite Transformations: an interactive experience built w
 
 ## Output
 
-[![Dot Test — Character Sprite Transformations](https://files.evalcases.com/cases/dot-test-character-sprite-transformations/cover-1381409f7fa3.webp)](https://www.evalcases.com/cases/dot-test-character-sprite-transformations)
+[![Dot Test — Character Sprite Transformations — watch on VibeBench](https://files.evalcases.com/cases/dot-test-character-sprite-transformations/x-image-b93589bf94ee.jpg)](https://www.evalcases.com/cases/dot-test-character-sprite-transformations)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/dot-test-character-sprite-transformations)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/dot-test-character-sprite-transformations)
 
 **Note:** Via @benchmark_lb900 on X.
 

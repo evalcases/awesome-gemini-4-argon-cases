@@ -13,9 +13,9 @@ Dancing Doll with Customizable Motion: a 3D scene built with Gemini 4 Argon, sho
 
 ## Output
 
-[![Dancing Doll with Customizable Motion](https://files.evalcases.com/cases/dancing-doll-with-customizable-motion/cover-8a468676b6c8.webp)](https://www.evalcases.com/cases/dancing-doll-with-customizable-motion)
+[![Dancing Doll with Customizable Motion — watch on VibeBench](https://files.evalcases.com/cases/dancing-doll-with-customizable-motion/x-image-3e00258f541b.jpg)](https://www.evalcases.com/cases/dancing-doll-with-customizable-motion)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/dancing-doll-with-customizable-motion)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/dancing-doll-with-customizable-motion)
 
 **Note:** Via @CodeByPoonam on X.
 

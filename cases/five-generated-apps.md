@@ -13,9 +13,9 @@ Five Generated Apps: an interactive experience built with Gemini 4 Argon, shown 
 
 ## Output
 
-[![Five Generated Apps](https://files.evalcases.com/cases/five-generated-apps/cover-27c308725810.webp)](https://www.evalcases.com/cases/five-generated-apps)
+[![Five Generated Apps — watch on VibeBench](https://files.evalcases.com/cases/five-generated-apps/x-image-da37271184a1.jpg)](https://www.evalcases.com/cases/five-generated-apps)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/five-generated-apps)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/five-generated-apps)
 
 **Note:** Via @daradoescode on X.
 

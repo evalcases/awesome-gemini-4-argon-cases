@@ -13,9 +13,9 @@ ECLIPSE — 3D Cinematic Title Sequence: a code-generated animation built with G
 
 ## Output
 
-[![ECLIPSE — 3D Cinematic Title Sequence](https://files.evalcases.com/cases/eclipse-3d-cinematic-title-sequence/cover-bfd921cd763f.webp)](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
+[![ECLIPSE — 3D Cinematic Title Sequence — watch on VibeBench](https://files.evalcases.com/cases/eclipse-3d-cinematic-title-sequence/x-image-326998c11992.jpg)](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/eclipse-3d-cinematic-title-sequence)
 
 **Note:** Via @pankajkumar_dev on X.
 

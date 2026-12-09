@@ -14,9 +14,9 @@ Blender Python Animation: a 3D scene built with Gemini 4 Argon, shown in a 10-se
 
 ## Output
 
-[![Blender Python Animation](https://files.evalcases.com/cases/blender-python-animation/cover-92e4f81231b6.webp)](https://www.evalcases.com/cases/blender-python-animation)
+[![Blender Python Animation — watch on VibeBench](https://files.evalcases.com/cases/blender-python-animation/x-image-d6b8065de48e.jpg)](https://www.evalcases.com/cases/blender-python-animation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/blender-python-animation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-python-animation)
 
 **Note:** Via @aicreataro on X.
 
