@@ -13,9 +13,9 @@ Jaquet Droz Automaton: a 3D scene built with Gemini 4 Argon, shown in a 90-secon
 
 ## Output
 
-[![Jaquet Droz Automaton](https://files.evalcases.com/cases/jaquet-droz-automaton/cover-c9026bb1bd4c.webp)](https://www.evalcases.com/cases/jaquet-droz-automaton)
+[![Jaquet Droz Automaton — watch on VibeBench](https://files.evalcases.com/cases/jaquet-droz-automaton/x-image-b070b8c4c369.jpg)](https://www.evalcases.com/cases/jaquet-droz-automaton)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/jaquet-droz-automaton)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/jaquet-droz-automaton)
 
 **Note:** Via @HarshithLucky3 on X.
 

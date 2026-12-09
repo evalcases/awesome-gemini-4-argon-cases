@@ -13,9 +13,9 @@ Fluffy Pumpkin with Real-Time Fur Physics: a 3D scene built with Gemini 4 Argon,
 
 ## Output
 
-[![Fluffy Pumpkin with Real-Time Fur Physics](https://files.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics/cover-6875ea0a9d92.webp)](https://www.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics)
+[![Fluffy Pumpkin with Real-Time Fur Physics — watch on VibeBench](https://files.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics/x-image-3fdbf9a2a55d.jpg)](https://www.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fluffy-pumpkin-with-real-time-fur-physics)
 
 **Note:** Via @thebuggeddev on X.
 

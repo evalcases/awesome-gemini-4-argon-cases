@@ -13,9 +13,9 @@ Japanese Pagoda — Google Demo Clip: a 3D scene built with Gemini 4 Argon, show
 
 ## Output
 
-[![Japanese Pagoda — Google Demo Clip](https://files.evalcases.com/cases/japanese-pagoda-google-demo-clip/cover-ef8e1a5ac10e.webp)](https://www.evalcases.com/cases/japanese-pagoda-google-demo-clip)
+[![Japanese Pagoda — Google Demo Clip — watch on VibeBench](https://files.evalcases.com/cases/japanese-pagoda-google-demo-clip/x-image-bd2e286d7486.jpg)](https://www.evalcases.com/cases/japanese-pagoda-google-demo-clip)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/japanese-pagoda-google-demo-clip)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/japanese-pagoda-google-demo-clip)
 
 **Note:** Via @LexnLin on X.
 

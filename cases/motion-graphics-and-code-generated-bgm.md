@@ -13,9 +13,9 @@ Motion Graphics and Code-Generated BGM: a code-generated animation built with Ge
 
 ## Output
 
-[![Motion Graphics and Code-Generated BGM](https://files.evalcases.com/cases/motion-graphics-and-code-generated-bgm/cover-dbd5ed2facb6.webp)](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
+[![Motion Graphics and Code-Generated BGM — watch on VibeBench](https://files.evalcases.com/cases/motion-graphics-and-code-generated-bgm/x-image-b85995a0ce3d.jpg)](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/motion-graphics-and-code-generated-bgm)
 
 **Note:** Via @Dontgiveup_26 on X.
 

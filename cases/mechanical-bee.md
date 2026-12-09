@@ -13,9 +13,9 @@ Mechanical Bee: a 3D scene built with Gemini 4 Argon, shown in a 39-second recor
 
 ## Output
 
-[![Mechanical Bee](https://files.evalcases.com/cases/mechanical-bee/cover-9bc45418de32.webp)](https://www.evalcases.com/cases/mechanical-bee)
+[![Mechanical Bee — watch on VibeBench](https://files.evalcases.com/cases/mechanical-bee/x-image-c0ba6442deaf.jpg)](https://www.evalcases.com/cases/mechanical-bee)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/mechanical-bee)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mechanical-bee)
 
 **Note:** Via @NovaXCode on X.
 

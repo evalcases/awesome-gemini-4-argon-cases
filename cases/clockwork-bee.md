@@ -13,9 +13,9 @@ Clockwork Bee: a 3D scene built with Gemini 4 Argon, shown in a 42-second record
 
 ## Output
 
-[![Clockwork Bee](https://files.evalcases.com/cases/clockwork-bee/cover-250a13afeb77.webp)](https://www.evalcases.com/cases/clockwork-bee)
+[![Clockwork Bee — watch on VibeBench](https://files.evalcases.com/cases/clockwork-bee/x-image-3c26d60fd0ed.jpg)](https://www.evalcases.com/cases/clockwork-bee)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/clockwork-bee)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/clockwork-bee)
 
 **Note:** Via @0xbenderxbt on X.
 

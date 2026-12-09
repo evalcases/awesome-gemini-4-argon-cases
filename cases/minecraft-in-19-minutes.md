@@ -14,9 +14,9 @@ Minecraft in 19 Minutes: a game built with Gemini 4 Argon, shown in a 67-second 
 
 ## Output
 
-[![Minecraft in 19 Minutes](https://files.evalcases.com/cases/minecraft-in-19-minutes/cover-b77984f8c523.webp)](https://www.evalcases.com/cases/minecraft-in-19-minutes)
+[![Minecraft in 19 Minutes — watch on VibeBench](https://files.evalcases.com/cases/minecraft-in-19-minutes/x-image-8822065fdefc.jpg)](https://www.evalcases.com/cases/minecraft-in-19-minutes)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/minecraft-in-19-minutes)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minecraft-in-19-minutes)
 
 **Note:** Via @notjazii on X.
 

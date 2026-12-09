@@ -13,9 +13,9 @@ Lantern-Lit Autumn Garden Walk: a 3D scene built with Gemini 4 Argon, shown in a
 
 ## Output
 
-[![Lantern-Lit Autumn Garden Walk](https://files.evalcases.com/cases/lantern-lit-autumn-garden-walk/cover-2a9351ff35d2.webp)](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
+[![Lantern-Lit Autumn Garden Walk — watch on VibeBench](https://files.evalcases.com/cases/lantern-lit-autumn-garden-walk/x-image-eb4afbf742f8.jpg)](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/lantern-lit-autumn-garden-walk)
 
 **Note:** Via @taiyo_ai_gakuse on X.
 

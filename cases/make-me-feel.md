@@ -13,9 +13,9 @@ Make Me Feel: an interactive experience built with Gemini 4 Argon, shown in an 8
 
 ## Output
 
-[![Make Me Feel](https://files.evalcases.com/cases/make-me-feel/cover-81e4610d5360.webp)](https://www.evalcases.com/cases/make-me-feel)
+[![Make Me Feel — watch on VibeBench](https://files.evalcases.com/cases/make-me-feel/x-image-5888adf3a1e2.jpg)](https://www.evalcases.com/cases/make-me-feel)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/make-me-feel)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/make-me-feel)
 
 **Note:** Via @MTSlive on X. Argon orchestrated a tool-assisted animated-short benchmark. The source does not identify every underlying media-generation tool.
 

@@ -13,9 +13,9 @@ High-Bypass Turbofan Jet Engine: a 3D scene built with Gemini 4 Argon, shown in 
 
 ## Output
 
-[![High-Bypass Turbofan Jet Engine](https://files.evalcases.com/cases/high-bypass-turbofan-jet-engine/cover-527a8b725668.webp)](https://www.evalcases.com/cases/high-bypass-turbofan-jet-engine)
+[![High-Bypass Turbofan Jet Engine — watch on VibeBench](https://files.evalcases.com/cases/high-bypass-turbofan-jet-engine/x-image-d048cf86bde3.jpg)](https://www.evalcases.com/cases/high-bypass-turbofan-jet-engine)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/high-bypass-turbofan-jet-engine)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/high-bypass-turbofan-jet-engine)
 
 **Note:** Via @ai_for_success on X.
 

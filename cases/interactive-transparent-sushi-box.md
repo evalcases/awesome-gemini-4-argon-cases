@@ -14,9 +14,9 @@ Interactive Transparent Sushi Box: an interactive experience built with Gemini 4
 
 ## Output
 
-[![Interactive Transparent Sushi Box](https://files.evalcases.com/cases/interactive-transparent-sushi-box/cover-a344ba8a878d.webp)](https://www.evalcases.com/cases/interactive-transparent-sushi-box)
+[![Interactive Transparent Sushi Box — watch on VibeBench](https://files.evalcases.com/cases/interactive-transparent-sushi-box/x-image-515cfb844429.jpg)](https://www.evalcases.com/cases/interactive-transparent-sushi-box)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-transparent-sushi-box)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-transparent-sushi-box)
 
 **Note:** Via @ann_nnng on X. The creator says Gemini 4 Argon built this Three.js sushi-box effect from one reference image. The original X video shows a finished interactive translucent box with ribbed plastic refraction, a hinged lid, modeled sushi, rotation and material variations. A creator reply links a playable version; neither an exact verbatim prompt nor the reference image was published in the reviewed post text. The highest X source available during collection was 2268 × 1504, below native 4K.
 

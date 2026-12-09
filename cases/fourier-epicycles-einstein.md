@@ -13,9 +13,9 @@ Fourier Epicycles — Einstein: a code-generated animation built with Gemini 4 A
 
 ## Output
 
-[![Fourier Epicycles — Einstein](https://files.evalcases.com/cases/fourier-epicycles-einstein/cover-aa04d0af1fad.webp)](https://www.evalcases.com/cases/fourier-epicycles-einstein)
+[![Fourier Epicycles — Einstein — watch on VibeBench](https://files.evalcases.com/cases/fourier-epicycles-einstein/x-image-f82b57e17189.jpg)](https://www.evalcases.com/cases/fourier-epicycles-einstein)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-einstein)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-einstein)
 
 **Note:** Via @osanseviero on X.
 

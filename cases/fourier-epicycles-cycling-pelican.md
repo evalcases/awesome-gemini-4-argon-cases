@@ -13,9 +13,9 @@ Fourier Epicycles — Cycling Pelican: a code-generated animation built with Gem
 
 ## Output
 
-[![Fourier Epicycles — Cycling Pelican](https://files.evalcases.com/cases/fourier-epicycles-cycling-pelican/cover-09940733e6b2.webp)](https://www.evalcases.com/cases/fourier-epicycles-cycling-pelican)
+[![Fourier Epicycles — Cycling Pelican — watch on VibeBench](https://files.evalcases.com/cases/fourier-epicycles-cycling-pelican/x-image-c6c4bafd2871.jpg)](https://www.evalcases.com/cases/fourier-epicycles-cycling-pelican)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-cycling-pelican)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-cycling-pelican)
 
 **Note:** Via @fofrAI on X. Code video by Argon; soundtrack uses Lyria 3.5, as stated by the creator.
 

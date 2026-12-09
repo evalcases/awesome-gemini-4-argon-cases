@@ -13,9 +13,9 @@ Battle Helicopter: a game built with Gemini 4 Argon, shown in a 72-second record
 
 ## Output
 
-[![Battle Helicopter](https://files.evalcases.com/cases/battle-helicopter/cover-88524c0072d0.webp)](https://www.evalcases.com/cases/battle-helicopter)
+[![Battle Helicopter — watch on VibeBench](https://files.evalcases.com/cases/battle-helicopter/x-image-cbc8387703d2.jpg)](https://www.evalcases.com/cases/battle-helicopter)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/battle-helicopter)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/battle-helicopter)
 
 **Note:** Via @thtbee_ on X. Mixed workflow: Argon and Nano Banana were used in the iterative creation process.
 

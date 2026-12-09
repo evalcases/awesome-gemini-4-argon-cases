@@ -19,9 +19,9 @@ Make a slow-reveal Fourier epicycle video of [thing], make the video in the styl
 
 ## Output
 
-[![Fourier Epicycles — Mona Lisa](https://files.evalcases.com/cases/fourier-epicycles-mona-lisa/cover-656f207aac4d.webp)](https://www.evalcases.com/cases/fourier-epicycles-mona-lisa)
+[![Fourier Epicycles — Mona Lisa — watch on VibeBench](https://files.evalcases.com/cases/fourier-epicycles-mona-lisa/x-image-e645927822d8.jpg)](https://www.evalcases.com/cases/fourier-epicycles-mona-lisa)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-mona-lisa)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/fourier-epicycles-mona-lisa)
 
 **Note:** Via @fofrAI on X. Code video by Argon; soundtrack uses Lyria 3.5, as stated by the creator.
 

@@ -13,9 +13,9 @@ Futuristic Game World and Arcade: a game built with Gemini 4 Argon, shown in a 1
 
 ## Output
 
-[![Futuristic Game World and Arcade](https://files.evalcases.com/cases/futuristic-game-world-and-arcade/cover-3e6e85c85316.webp)](https://www.evalcases.com/cases/futuristic-game-world-and-arcade)
+[![Futuristic Game World and Arcade — watch on VibeBench](https://files.evalcases.com/cases/futuristic-game-world-and-arcade/x-image-e616b1954464.jpg)](https://www.evalcases.com/cases/futuristic-game-world-and-arcade)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/futuristic-game-world-and-arcade)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/futuristic-game-world-and-arcade)
 
 **Note:** Via @shota7180 on X.
 

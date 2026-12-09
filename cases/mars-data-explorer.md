@@ -13,9 +13,9 @@ Mars Data Explorer: an interactive experience built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Mars Data Explorer](https://files.evalcases.com/cases/mars-data-explorer/cover-d978390e28ea.webp)](https://www.evalcases.com/cases/mars-data-explorer)
+[![Mars Data Explorer — watch on VibeBench](https://files.evalcases.com/cases/mars-data-explorer/x-image-315a9185f21f.jpg)](https://www.evalcases.com/cases/mars-data-explorer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/mars-data-explorer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mars-data-explorer)
 
 **Note:** Via @sundarpichai on X.
 

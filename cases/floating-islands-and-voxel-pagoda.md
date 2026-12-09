@@ -14,9 +14,9 @@ Floating Islands and Voxel Pagoda: a 3D scene built with Gemini 4 Argon, shown i
 
 ## Output
 
-[![Floating Islands and Voxel Pagoda](https://files.evalcases.com/cases/floating-islands-and-voxel-pagoda/cover-a89528cfc9fe.webp)](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
+[![Floating Islands and Voxel Pagoda — watch on VibeBench](https://files.evalcases.com/cases/floating-islands-and-voxel-pagoda/x-image-f18af5ad5320.jpg)](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/floating-islands-and-voxel-pagoda)
 
 **Note:** Via @thtbee_ on X.
 

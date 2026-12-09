@@ -13,9 +13,9 @@ Manhattan Oil Painting in Code: a code-generated animation built with Gemini 4 A
 
 ## Output
 
-[![Manhattan Oil Painting in Code](https://files.evalcases.com/cases/manhattan-oil-painting-in-code/cover-c6579145a6d1.webp)](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
+[![Manhattan Oil Painting in Code — watch on VibeBench](https://files.evalcases.com/cases/manhattan-oil-painting-in-code/x-image-2fb7bd7c54b7.jpg)](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/manhattan-oil-painting-in-code)
 
 **Note:** Via @_philschmid on X.
 

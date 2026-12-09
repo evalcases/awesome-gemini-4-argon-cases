@@ -20,9 +20,9 @@ HTML・CSS・JavaScriptを1つのHTMLファイルにまとめ、ブラウザだ�
 
 ## Output
 
-[![3D Shooting Game](../assets/3d-shooting-game.jpg)](https://www.evalcases.com/cases/3d-shooting-game)
+[![3D Shooting Game — watch on VibeBench](../assets/3d-shooting-game.jpg)](https://www.evalcases.com/cases/3d-shooting-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/3d-shooting-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/3d-shooting-game)
 
 **Note:** Via @npaka123 on X.
 

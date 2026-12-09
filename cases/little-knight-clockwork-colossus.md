@@ -13,9 +13,9 @@ Little Knight: Clockwork Colossus: a game built with Gemini 4 Argon, shown in a 
 
 ## Output
 
-[![Little Knight: Clockwork Colossus](https://files.evalcases.com/cases/little-knight-clockwork-colossus/cover-f128914bac82.webp)](https://www.evalcases.com/cases/little-knight-clockwork-colossus)
+[![Little Knight: Clockwork Colossus — watch on VibeBench](https://files.evalcases.com/cases/little-knight-clockwork-colossus/x-image-d585ef75d6dd.jpg)](https://www.evalcases.com/cases/little-knight-clockwork-colossus)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/little-knight-clockwork-colossus)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/little-knight-clockwork-colossus)
 
 **Note:** Via @yogeshsingla481 on X.
 

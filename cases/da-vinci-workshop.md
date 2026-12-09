@@ -26,9 +26,9 @@ The 3D experience should feel polished, visually impressive, and actually demons
 
 ## Output
 
-[![Da Vinci Workshop](https://files.evalcases.com/cases/da-vinci-workshop/cover-981971d32c08.webp)](https://www.evalcases.com/cases/da-vinci-workshop)
+[![Da Vinci Workshop — watch on VibeBench](https://files.evalcases.com/cases/da-vinci-workshop/x-image-12a7549351f7.jpg)](https://www.evalcases.com/cases/da-vinci-workshop)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/da-vinci-workshop)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/da-vinci-workshop)
 
 **Note:** Via @maxescu on X.
 

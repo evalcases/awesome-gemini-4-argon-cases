@@ -14,9 +14,9 @@ Ancient Aztec Voxel City: a 3D scene built with Gemini 4 Argon, shown in a 23-se
 
 ## Output
 
-[![Ancient Aztec Voxel City](https://files.evalcases.com/cases/ancient-aztec-voxel-city/cover-edcc2e6d9bcd.webp)](https://www.evalcases.com/cases/ancient-aztec-voxel-city)
+[![Ancient Aztec Voxel City — watch on VibeBench](https://files.evalcases.com/cases/ancient-aztec-voxel-city/x-image-43e2abecb1cf.jpg)](https://www.evalcases.com/cases/ancient-aztec-voxel-city)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/ancient-aztec-voxel-city)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ancient-aztec-voxel-city)
 
 **Note:** Via @ashen_one on X.
 

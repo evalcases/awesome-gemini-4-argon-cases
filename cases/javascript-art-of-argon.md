@@ -19,9 +19,9 @@ java script art of Argon
 
 ## Output
 
-[![JavaScript Art of Argon](https://files.evalcases.com/cases/javascript-art-of-argon/cover-5d47150a7dd1.webp)](https://www.evalcases.com/cases/javascript-art-of-argon)
+[![JavaScript Art of Argon — watch on VibeBench](https://files.evalcases.com/cases/javascript-art-of-argon/x-image-8dba6210b0fe.jpg)](https://www.evalcases.com/cases/javascript-art-of-argon)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/javascript-art-of-argon)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/javascript-art-of-argon)
 
 **Note:** Via @HarshithLucky3 on X.
 

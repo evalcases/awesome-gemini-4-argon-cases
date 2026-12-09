@@ -13,9 +13,9 @@ Interactive String Art Demonstration: an interactive experience built with Gemin
 
 ## Output
 
-[![Interactive String Art Demonstration](https://files.evalcases.com/cases/interactive-string-art-demonstration/cover-972d7108fb77.webp)](https://www.evalcases.com/cases/interactive-string-art-demonstration)
+[![Interactive String Art Demonstration — watch on VibeBench](https://files.evalcases.com/cases/interactive-string-art-demonstration/x-image-6b26516e3125.jpg)](https://www.evalcases.com/cases/interactive-string-art-demonstration)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-string-art-demonstration)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-string-art-demonstration)
 
 **Note:** Via @vamsibatchuk on X.
 

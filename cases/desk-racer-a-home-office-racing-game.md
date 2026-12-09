@@ -13,9 +13,9 @@ Desk Racer — A Home Office Racing Game: a game built with Gemini 4 Argon, show
 
 ## Output
 
-[![Desk Racer — A Home Office Racing Game](https://files.evalcases.com/cases/desk-racer-a-home-office-racing-game/cover-9d1e5f0ae3a1.webp)](https://www.evalcases.com/cases/desk-racer-a-home-office-racing-game)
+[![Desk Racer — A Home Office Racing Game — watch on VibeBench](https://files.evalcases.com/cases/desk-racer-a-home-office-racing-game/x-image-db41268b312c.jpg)](https://www.evalcases.com/cases/desk-racer-a-home-office-racing-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/desk-racer-a-home-office-racing-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/desk-racer-a-home-office-racing-game)
 
 **Note:** Via @genevieve__h on X.
 

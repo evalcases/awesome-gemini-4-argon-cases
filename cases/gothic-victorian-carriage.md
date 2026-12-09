@@ -13,9 +13,9 @@ Gothic Victorian Carriage: a 3D scene built with Gemini 4 Argon, shown in a 50-s
 
 ## Output
 
-[![Gothic Victorian Carriage](https://files.evalcases.com/cases/gothic-victorian-carriage/cover-b435b635dd9f.webp)](https://www.evalcases.com/cases/gothic-victorian-carriage)
+[![Gothic Victorian Carriage — watch on VibeBench](https://files.evalcases.com/cases/gothic-victorian-carriage/x-image-333b34bdec93.jpg)](https://www.evalcases.com/cases/gothic-victorian-carriage)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/gothic-victorian-carriage)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gothic-victorian-carriage)
 
 **Note:** Via @thebuggeddev on X.
 

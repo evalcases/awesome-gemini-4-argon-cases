@@ -13,9 +13,9 @@ Jelly Cooking Mama: a game built with Gemini 4 Argon, shown in a 12-second recor
 
 ## Output
 
-[![Jelly Cooking Mama](https://files.evalcases.com/cases/jelly-cooking-mama/cover-0621ddb45259.webp)](https://www.evalcases.com/cases/jelly-cooking-mama)
+[![Jelly Cooking Mama — watch on VibeBench](https://files.evalcases.com/cases/jelly-cooking-mama/x-image-30e046ec1aa7.jpg)](https://www.evalcases.com/cases/jelly-cooking-mama)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/jelly-cooking-mama)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/jelly-cooking-mama)
 
 **Note:** Via @kat_kampf on X.
 

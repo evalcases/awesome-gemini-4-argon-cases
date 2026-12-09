@@ -13,9 +13,9 @@ Japanese Castle and Cherry Blossoms: a 3D scene built with Gemini 4 Argon, shown
 
 ## Output
 
-[![Japanese Castle and Cherry Blossoms](https://files.evalcases.com/cases/japanese-castle-and-cherry-blossoms/cover-f9d905ce65a2.webp)](https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms)
+[![Japanese Castle and Cherry Blossoms — watch on VibeBench](https://files.evalcases.com/cases/japanese-castle-and-cherry-blossoms/x-image-38d73ae24b1a.jpg)](https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms)
 
 **Note:** Via @shota7180 on X.
 

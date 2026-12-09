@@ -14,9 +14,9 @@ Minecraft Recreation: a game built with Gemini 4 Argon, shown in a 60-second rec
 
 ## Output
 
-[![Minecraft Recreation](https://files.evalcases.com/cases/minecraft-recreation/cover-2bf9ae870fe9.webp)](https://www.evalcases.com/cases/minecraft-recreation)
+[![Minecraft Recreation — watch on VibeBench](https://files.evalcases.com/cases/minecraft-recreation/x-image-dbf1fee3d8fc.jpg)](https://www.evalcases.com/cases/minecraft-recreation)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/minecraft-recreation)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minecraft-recreation)
 
 **Note:** Via @ashen_one on X.
 

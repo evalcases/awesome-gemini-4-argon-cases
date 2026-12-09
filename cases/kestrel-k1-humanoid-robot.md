@@ -14,9 +14,9 @@ Kestrel K1 Humanoid Robot: a 3D scene built with Gemini 4 Argon, shown in a 71-s
 
 ## Output
 
-[![Kestrel K1 Humanoid Robot](https://files.evalcases.com/cases/kestrel-k1-humanoid-robot/cover-bec06198c525.webp)](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
+[![Kestrel K1 Humanoid Robot — watch on VibeBench](https://files.evalcases.com/cases/kestrel-k1-humanoid-robot/x-image-c4d341c1e5a3.jpg)](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/kestrel-k1-humanoid-robot)
 
 **Note:** Via @thtbee_ on X. The creator reports about 30 hours of iterative direction using Gemini 4 Argon, Three.js and Blender.
 

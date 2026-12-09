@@ -13,9 +13,9 @@ Interactive Multi-Scene Animation and Music: a code-generated animation built wi
 
 ## Output
 
-[![Interactive Multi-Scene Animation and Music](https://files.evalcases.com/cases/interactive-multi-scene-animation-and-music/cover-f6bede70cc7d.webp)](https://www.evalcases.com/cases/interactive-multi-scene-animation-and-music)
+[![Interactive Multi-Scene Animation and Music — watch on VibeBench](https://files.evalcases.com/cases/interactive-multi-scene-animation-and-music/x-image-a97c0d1cafd5.jpg)](https://www.evalcases.com/cases/interactive-multi-scene-animation-and-music)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-multi-scene-animation-and-music)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-multi-scene-animation-and-music)
 
 **Note:** Via @googledevs on X.
 

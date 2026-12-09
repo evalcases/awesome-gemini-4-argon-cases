@@ -13,9 +13,9 @@ Interactive Island and Sailboat: a 3D scene built with Gemini 4 Argon, shown in 
 
 ## Output
 
-[![Interactive Island and Sailboat](https://files.evalcases.com/cases/interactive-island-and-sailboat/cover-84a8920b25be.webp)](https://www.evalcases.com/cases/interactive-island-and-sailboat)
+[![Interactive Island and Sailboat — watch on VibeBench](https://files.evalcases.com/cases/interactive-island-and-sailboat/x-image-989a921dbbf9.jpg)](https://www.evalcases.com/cases/interactive-island-and-sailboat)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/interactive-island-and-sailboat)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-island-and-sailboat)
 
 **Note:** Via @ai_for_success on X.
 

@@ -13,9 +13,9 @@ Heatsink Racing: a game built with Gemini 4 Argon, shown in a 42-second recordin
 
 ## Output
 
-[![Heatsink Racing](https://files.evalcases.com/cases/heatsink-racing/cover-7cef24a862bc.webp)](https://www.evalcases.com/cases/heatsink-racing)
+[![Heatsink Racing — watch on VibeBench](https://files.evalcases.com/cases/heatsink-racing/x-image-7c710ac370b3.jpg)](https://www.evalcases.com/cases/heatsink-racing)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/heatsink-racing)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/heatsink-racing)
 
 **Note:** Via @aniketjart on X.
 

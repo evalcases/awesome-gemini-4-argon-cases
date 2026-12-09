@@ -13,9 +13,9 @@ Kinetic Typography: a code-generated animation built with Gemini 4 Argon, shown 
 
 ## Output
 
-[![Kinetic Typography](https://files.evalcases.com/cases/kinetic-typography/cover-f8911927f6b6.webp)](https://www.evalcases.com/cases/kinetic-typography)
+[![Kinetic Typography — watch on VibeBench](https://files.evalcases.com/cases/kinetic-typography/x-image-12bc8d09f768.jpg)](https://www.evalcases.com/cases/kinetic-typography)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/kinetic-typography)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/kinetic-typography)
 
 **Note:** Via @sundarpichai on X.
 

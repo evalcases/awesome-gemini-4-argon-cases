@@ -13,9 +13,9 @@ Castle: a 3D scene built with Gemini 4 Argon, shown in a 35-second recording sha
 
 ## Output
 
-[![Castle](https://files.evalcases.com/cases/castle/cover-ebdc241390dc.webp)](https://www.evalcases.com/cases/castle)
+[![Castle — watch on VibeBench](https://files.evalcases.com/cases/castle/x-image-f9e18eb82a52.jpg)](https://www.evalcases.com/cases/castle)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/castle)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/castle)
 
 **Note:** Via @doe_naps on X.
 

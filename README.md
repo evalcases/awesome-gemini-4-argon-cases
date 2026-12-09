@@ -98,8 +98,8 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [VibeBench](
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dot-test-character-sprite-transformations"><img src="assets/thumbs/dot-test-character-sprite-transformations.jpg" width="200" alt="Dot Test — Character Sprite Transformations"></a><br><a href="cases/dot-test-character-sprite-transformations.md">Dot Test — Character Sprite Transformations</a> · 👍 104</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tendon-robot-hand"><img src="assets/thumbs/tendon-robot-hand.jpg" width="200" alt="Tendon Robot Hand"></a><br><a href="cases/tendon-robot-hand.md">Tendon Robot Hand</a> · 👍 102</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-shooting-game"><img src="assets/thumbs/3d-shooting-game.jpg" width="200" alt="3D Shooting Game"></a><br><a href="cases/3d-shooting-game.md">3D Shooting Game</a> · 👍 89</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-campfire"><img src="assets/thumbs/blender-campfire.jpg" width="200" alt="Blender Campfire"></a><br><a href="cases/blender-campfire.md">Blender Campfire</a> · 👍 89</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-shooting-game"><img src="assets/thumbs/3d-shooting-game.jpg" width="200" alt="3D Shooting Game"></a><br><a href="cases/3d-shooting-game.md">3D Shooting Game</a> · 👍 89</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/argon-valley"><img src="assets/thumbs/argon-valley.jpg" width="200" alt="Argon Valley"></a><br><a href="cases/argon-valley.md">Argon Valley</a> · 👍 87</td>

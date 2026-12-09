@@ -13,9 +13,9 @@ Jupiter Moog Synthesizer: an interactive experience built with Gemini 4 Argon, s
 
 ## Output
 
-[![Jupiter Moog Synthesizer](https://files.evalcases.com/cases/jupiter-moog-synthesizer/cover-53d3530f5855.webp)](https://www.evalcases.com/cases/jupiter-moog-synthesizer)
+[![Jupiter Moog Synthesizer — watch on VibeBench](https://files.evalcases.com/cases/jupiter-moog-synthesizer/x-image-151de71f64fa.jpg)](https://www.evalcases.com/cases/jupiter-moog-synthesizer)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/jupiter-moog-synthesizer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/jupiter-moog-synthesizer)
 
 **Note:** Via @maxescu on X.
 

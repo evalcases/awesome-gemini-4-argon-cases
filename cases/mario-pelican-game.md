@@ -13,9 +13,9 @@ Mario Pelican Game: a game built with Gemini 4 Argon, shown in a 27-second recor
 
 ## Output
 
-[![Mario Pelican Game](https://files.evalcases.com/cases/mario-pelican-game/cover-620fe7416397.webp)](https://www.evalcases.com/cases/mario-pelican-game)
+[![Mario Pelican Game — watch on VibeBench](https://files.evalcases.com/cases/mario-pelican-game/x-image-666ed08aa9ae.jpg)](https://www.evalcases.com/cases/mario-pelican-game)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/mario-pelican-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mario-pelican-game)
 
 **Note:** Via @shenfanlaogou on X.
 
