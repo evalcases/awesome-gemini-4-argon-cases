@@ -12,6 +12,12 @@ Minecraft in 19 Minutes: a game built with Gemini 4 Argon, shown in a 67-second 
 | Author | [@notjazii](https://x.com/notjazii) |
 | Original post | 72k views · 240 likes · 8 reposts · 43 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Build a Minecraft clone as a single HTML file. Make it as beautiful as possible and add all features that the original game has. Add nether, end, all mobs, biomes, blocks, items, features and beautiful shaders (reflecting water, ray tracing like lighting,...). The game should look absolutely stunning. Make it as good as possible. It should look better than the original game and have ALL of its features
+```
+
 ## Output
 
 [![Minecraft in 19 Minutes — watch on EvalCases](https://files.evalcases.com/cases/minecraft-in-19-minutes/x-image-8822065fdefc.jpg)](https://www.evalcases.com/cases/minecraft-in-19-minutes)

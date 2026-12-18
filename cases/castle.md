@@ -11,6 +11,12 @@ Castle: a 3D scene built with Gemini 4 Argon, shown in a 35-second recording sha
 | Author | [@doe_naps](https://x.com/doe_naps) |
 | Original post | 14k views · 210 likes · 3 reposts · 21 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Create an interactive 3D medieval European-style castle that can be operated in a browser. Include a moat, drawbridge, towers, stone walls, flags, a forest, and day/night switching.
+```
+
 ## Output
 
 [![Castle — watch on EvalCases](https://files.evalcases.com/cases/castle/x-image-f9e18eb82a52.jpg)](https://www.evalcases.com/cases/castle)
