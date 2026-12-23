@@ -5,7 +5,7 @@
 The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
-**Released:** 2026-10-12  
+**Released:** 2026-10-13  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-argon
 
 ## Cases (107)
@@ -54,8 +54,8 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mechanical-bee"><img src="assets/thumbs/mechanical-bee.jpg" width="200" alt="Mechanical Bee"></a><br><a href="cases/mechanical-bee.md">Mechanical Bee</a> · 👍 341</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-daily-life-of-a-bee"><img src="assets/thumbs/the-daily-life-of-a-bee.jpg" width="200" alt="The Daily Life of a Bee"></a><br><a href="cases/the-daily-life-of-a-bee.md">The Daily Life of a Bee</a> · 👍 312</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/banana-test"><img src="assets/thumbs/banana-test.jpg" width="200" alt="Banana Test"></a><br><a href="cases/banana-test.md">Banana Test</a> · 👍 312</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-daily-life-of-a-bee"><img src="assets/thumbs/the-daily-life-of-a-bee.jpg" width="200" alt="The Daily Life of a Bee"></a><br><a href="cases/the-daily-life-of-a-bee.md">The Daily Life of a Bee</a> · 👍 312</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kestrel-k1-humanoid-robot"><img src="assets/thumbs/kestrel-k1-humanoid-robot.jpg" width="200" alt="Kestrel K1 Humanoid Robot"></a><br><a href="cases/kestrel-k1-humanoid-robot.md">Kestrel K1 Humanoid Robot</a> · 👍 301</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/uss-enterprise-in-blender"><img src="assets/thumbs/uss-enterprise-in-blender.jpg" width="200" alt="USS Enterprise in Blender"></a><br><a href="cases/uss-enterprise-in-blender.md">USS Enterprise in Blender</a> · 👍 265</td>
 </tr>
@@ -117,13 +117,13 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/make-me-feel"><img src="assets/thumbs/make-me-feel.jpg" width="200" alt="Make Me Feel"></a><br><a href="cases/make-me-feel.md">Make Me Feel</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/high-bypass-turbofan-jet-engine"><img src="assets/thumbs/high-bypass-turbofan-jet-engine.jpg" width="200" alt="High-Bypass Turbofan Jet Engine"></a><br><a href="cases/high-bypass-turbofan-jet-engine.md">High-Bypass Turbofan Jet Engine</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-corridor"><img src="assets/thumbs/the-corridor.jpg" width="200" alt="The Corridor"></a><br><a href="cases/the-corridor.md">The Corridor</a> · 👍 67</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-hole-in-python"><img src="assets/thumbs/black-hole-in-python.jpg" width="200" alt="Black Hole in Python"></a><br><a href="cases/black-hole-in-python.md">Black Hole in Python</a> · 👍 66</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sauna-designer"><img src="assets/thumbs/sauna-designer.jpg" width="200" alt="Sauna Designer"></a><br><a href="cases/sauna-designer.md">Sauna Designer</a> · 👍 66</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sauna-designer"><img src="assets/thumbs/sauna-designer.jpg" width="200" alt="Sauna Designer"></a><br><a href="cases/sauna-designer.md">Sauna Designer</a> · 👍 66</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-hole-in-python"><img src="assets/thumbs/black-hole-in-python.jpg" width="200" alt="Black Hole in Python"></a><br><a href="cases/black-hole-in-python.md">Black Hole in Python</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/clockwork-bee"><img src="assets/thumbs/clockwork-bee.jpg" width="200" alt="Clockwork Bee"></a><br><a href="cases/clockwork-bee.md">Clockwork Bee</a> · 👍 65</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-python-animation"><img src="assets/thumbs/blender-python-animation.jpg" width="200" alt="Blender Python Animation"></a><br><a href="cases/blender-python-animation.md">Blender Python Animation</a> · 👍 63</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/san-francisco-in-3d"><img src="assets/thumbs/san-francisco-in-3d.jpg" width="200" alt="San Francisco in 3D"></a><br><a href="cases/san-francisco-in-3d.md">San Francisco in 3D</a> · 👍 63</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-python-animation"><img src="assets/thumbs/blender-python-animation.jpg" width="200" alt="Blender Python Animation"></a><br><a href="cases/blender-python-animation.md">Blender Python Animation</a> · 👍 63</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ascii-tree"><img src="assets/thumbs/ascii-tree.jpg" width="200" alt="ASCII Tree"></a><br><a href="cases/ascii-tree.md">ASCII Tree</a> · 👍 62</td>
@@ -132,15 +132,15 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jaquet-droz-automaton"><img src="assets/thumbs/jaquet-droz-automaton.jpg" width="200" alt="Jaquet Droz Automaton"></a><br><a href="cases/jaquet-droz-automaton.md">Jaquet Droz Automaton</a> · 👍 58</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chibi-game-trailer"><img src="assets/thumbs/chibi-game-trailer.jpg" width="200" alt="Chibi Game Trailer"></a><br><a href="cases/chibi-game-trailer.md">Chibi Game Trailer</a> · 👍 57</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/resin-block-miniature-island"><img src="assets/thumbs/resin-block-miniature-island.jpg" width="200" alt="Resin Block Miniature Island"></a><br><a href="cases/resin-block-miniature-island.md">Resin Block Miniature Island</a> · 👍 57</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chibi-game-trailer"><img src="assets/thumbs/chibi-game-trailer.jpg" width="200" alt="Chibi Game Trailer"></a><br><a href="cases/chibi-game-trailer.md">Chibi Game Trailer</a> · 👍 57</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/grand-theft-argon"><img src="assets/thumbs/grand-theft-argon.jpg" width="200" alt="Grand Theft Argon"></a><br><a href="cases/grand-theft-argon.md">Grand Theft Argon</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-multi-scene-animation-and-music"><img src="assets/thumbs/interactive-multi-scene-animation-and-music.jpg" width="200" alt="Interactive Multi-Scene Animation and Music"></a><br><a href="cases/interactive-multi-scene-animation-and-music.md">Interactive Multi-Scene Animation and Music</a> · 👍 56</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/arabic-motion-graphics"><img src="assets/thumbs/arabic-motion-graphics.jpg" width="200" alt="Arabic Motion Graphics"></a><br><a href="cases/arabic-motion-graphics.md">Arabic Motion Graphics</a> · 👍 53</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-and-zebra-svg"><img src="assets/thumbs/pelican-and-zebra-svg.jpg" width="200" alt="Pelican and Zebra SVG"></a><br><a href="cases/pelican-and-zebra-svg.md">Pelican and Zebra SVG</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/animated-personal-website"><img src="assets/thumbs/animated-personal-website.jpg" width="200" alt="Animated Personal Website"></a><br><a href="cases/animated-personal-website.md">Animated Personal Website</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-and-zebra-svg"><img src="assets/thumbs/pelican-and-zebra-svg.jpg" width="200" alt="Pelican and Zebra SVG"></a><br><a href="cases/pelican-and-zebra-svg.md">Pelican and Zebra SVG</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minecraft-recreation"><img src="assets/thumbs/minecraft-recreation.jpg" width="200" alt="Minecraft Recreation"></a><br><a href="cases/minecraft-recreation.md">Minecraft Recreation</a> · 👍 50</td>
 </tr>
 <tr>
@@ -151,18 +151,18 @@ The best real-world Gemini 4 Argon outputs people posted, picked by [EvalCases](
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-architect-of-paper-and-light"><img src="assets/thumbs/the-architect-of-paper-and-light.jpg" width="200" alt="The Architect of Paper and Light"></a><br><a href="cases/the-architect-of-paper-and-light.md">The Architect of Paper and Light</a> · 👍 39</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/image-to-3d-cat"><img src="assets/thumbs/image-to-3d-cat.jpg" width="200" alt="Image to 3D Cat"></a><br><a href="cases/image-to-3d-cat.md">Image to 3D Cat</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aurora-theme-switcher-in-flutter"><img src="assets/thumbs/aurora-theme-switcher-in-flutter.jpg" width="200" alt="Aurora Theme Switcher in Flutter"></a><br><a href="cases/aurora-theme-switcher-in-flutter.md">Aurora Theme Switcher in Flutter</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/image-to-3d-cat"><img src="assets/thumbs/image-to-3d-cat.jpg" width="200" alt="Image to 3D Cat"></a><br><a href="cases/image-to-3d-cat.md">Image to 3D Cat</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mario-pelican-game"><img src="assets/thumbs/mario-pelican-game.jpg" width="200" alt="Mario Pelican Game"></a><br><a href="cases/mario-pelican-game.md">Mario Pelican Game</a> · 👍 36</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/custom-physics-engine"><img src="assets/thumbs/custom-physics-engine.jpg" width="200" alt="Custom Physics Engine"></a><br><a href="cases/custom-physics-engine.md">Custom Physics Engine</a> · 👍 32</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-cycling-devin-test"><img src="assets/thumbs/svg-pelican-cycling-devin-test.jpg" width="200" alt="SVG Pelican Cycling — Devin Test"></a><br><a href="cases/svg-pelican-cycling-devin-test.md">SVG Pelican Cycling — Devin Test</a> · 👍 31</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dancing-doll-with-customizable-motion"><img src="assets/thumbs/dancing-doll-with-customizable-motion.jpg" width="200" alt="Dancing Doll with Customizable Motion"></a><br><a href="cases/dancing-doll-with-customizable-motion.md">Dancing Doll with Customizable Motion</a> · 👍 30</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms"><img src="assets/thumbs/japanese-castle-and-cherry-blossoms.jpg" width="200" alt="Japanese Castle and Cherry Blossoms"></a><br><a href="cases/japanese-castle-and-cherry-blossoms.md">Japanese Castle and Cherry Blossoms</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/peacock-riding-a-bicycle"><img src="assets/thumbs/peacock-riding-a-bicycle.jpg" width="200" alt="Peacock Riding a Bicycle"></a><br><a href="cases/peacock-riding-a-bicycle.md">Peacock Riding a Bicycle</a> · 👍 29</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/peacock-riding-a-bicycle"><img src="assets/thumbs/peacock-riding-a-bicycle.jpg" width="200" alt="Peacock Riding a Bicycle"></a><br><a href="cases/peacock-riding-a-bicycle.md">Peacock Riding a Bicycle</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/japanese-castle-and-cherry-blossoms"><img src="assets/thumbs/japanese-castle-and-cherry-blossoms.jpg" width="200" alt="Japanese Castle and Cherry Blossoms"></a><br><a href="cases/japanese-castle-and-cherry-blossoms.md">Japanese Castle and Cherry Blossoms</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/trang-an-boat-tour"><img src="assets/thumbs/trang-an-boat-tour.jpg" width="200" alt="Trang An Boat Tour"></a><br><a href="cases/trang-an-boat-tour.md">Trang An Boat Tour</a> · 👍 28</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/little-knight-clockwork-colossus"><img src="assets/thumbs/little-knight-clockwork-colossus.jpg" width="200" alt="Little Knight: Clockwork Colossus"></a><br><a href="cases/little-knight-clockwork-colossus.md">Little Knight: Clockwork Colossus</a> · 👍 27</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/da-vinci-workshop"><img src="assets/thumbs/da-vinci-workshop.jpg" width="200" alt="Da Vinci Workshop"></a><br><a href="cases/da-vinci-workshop.md">Da Vinci Workshop</a> · 👍 26</td>
@@ -188,8 +188,8 @@ Gemini 4 Argon side by side with other models. Each comparison also appears in t
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/web-swinging-manhattan-comparison"><img src="assets/thumbs/web-swinging-manhattan-comparison.jpg" width="200" alt="Web-Swinging Through Manhattan"></a><br><a href="comparisons/web-swinging-manhattan-comparison.md">Web-Swinging Through Manhattan</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/temple-escape-comparison"><img src="assets/thumbs/temple-escape-comparison.jpg" width="200" alt="Temple Escape Game Comparison"></a><br><a href="comparisons/temple-escape-comparison.md">Temple Escape Game Comparison</a> · 👍 57</td>
